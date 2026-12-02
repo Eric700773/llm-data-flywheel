@@ -1,0 +1,13 @@
+LLM Data Flywheel - Data Governance Extension
+
+This project is based on Data-Juicer, Copyright its respective contributors,
+licensed under the Apache License, Version 2.0.
+
+Upstream source: https://github.com/datajuicer/data-juicer
+Locked release: v1.6.3
+Locked commit: b5fb99b8b4b7cc34a49e79e7f7cf0f48ddb7d26c
+
+The upstream repository at the locked commit does not contain a standalone
+NOTICE file. Therefore, there is no upstream NOTICE text to reproduce. The
+upstream LICENSE file is retained verbatim. Project-specific implementation is
+kept under custom_pipeline/ and project recipes are kept under configs/.

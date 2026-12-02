@@ -1,0 +1,602 @@
+[
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "240",
+    "prediction_sha256": "6af1f692e9496c6d0b668316eccb93276ae6b6774fa728aac31ff40a38318760",
+    "prompt_sha256": "4dbb980c66277c03357e1a9e3ed72b91dcbfb0140a4aaf67d2ab1f0e9cb86d71",
+    "reason": "Expected 216.0, got 240.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 0,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 55,
+      "total_tokens": 59
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "两人从相距 42 千米的两地相向而行，小明每小时走 4.5 千米，小红每小时走 6 千米。  \n他们的共同速度为 $4.5 + 6 = 10.5$ 千米/小时。  \n相遇所需的时间等于总路程除以共同速度，即 $42 \\div 10.5 = 4$ 小时。",
+    "prediction_sha256": "0eae12b63f836472ba5e38c110bbacd5bc23e86f72799cc56fb7df3196f1dd26",
+    "prompt_sha256": "679f3521103f77b9455909ddf64e0e3b520881606dbe35b9e05d3095d79f9032",
+    "reason": "Matched numeric 4.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 1,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 86,
+      "prompt_tokens": 52,
+      "total_tokens": 138
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设长方形的长为 $L$ 米，宽为 $W$ 米。\n\n根据题意，长方形周长为 280 米，且长比宽多 20 米，可列出方程：\n$$2 \\times (L + W) = 280$$\n$$L + W = 140$$\n\n又因为长比宽多 20 米，即：\n$$L - W = 20$$\n\n将两个方程联立求解：\n$$(L + W) + (L - W) = 140 + 20$$\n$$2L = 160$$\n$$L = 80$$\n\n代入 $L + W = 140$ 得：\n$$80 + W = 140$$\n$$W = 60$$\n\n所以，长方形的长是 80 米，宽是 60 米。\n\n最后计算面积：\n$$\\text{面积} = L \\times W = 80 \\times 60 = 4800 \\text{ 平方米}$$",
+    "prediction_sha256": "063991009ebd0ed1192faa62880d178bcb93ded6e22544f2f39a3bb1772ac808",
+    "prompt_sha256": "398381f3908738c7546205a6434a40f0f6660404cc76937f5125e5a45d6d96a7",
+    "reason": "Matched numeric 4800.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 2,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 244,
+      "prompt_tokens": 43,
+      "total_tokens": 287
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "首先，计算商品在涨价 10% 后的价格。原价 500 元，上涨 10% 后，新价格为：\n$$500 \\times (1 + 10\\%) = 500 \\times 1.1 = 550 \\text{（元）}$$\n\n接着，将涨价后的价格打八折出售。八折即按 80% 出售，因此：\n$$550 \\times 80\\% = 550 \\times 0.8 = 440 \\text{（元）}$$\n\n最终售价是 440 元。",
+    "prediction_sha256": "efc9f64043c5ccdc98058688ebb8582dd8a7744eb7a808aee8ede05770cbe926",
+    "prompt_sha256": "3ba74dd7b600593894e10de085d18074ee6cc060fc51641ea3698d03bfe5279a",
+    "reason": "Matched numeric 440.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 3,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 145,
+      "prompt_tokens": 39,
+      "total_tokens": 184
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设连续三个奇数分别为 $a$、$a+2$ 和 $a+4$。  \n根据题意，它们的和为 81：\n$$a + (a+2) + (a+4) = 81$$\n$$3a + 6 = 81$$\n$$3a = 75$$\n$$a = 25$$\n\n因此，这三个奇数分别是 25、27 和 29，其中最大的那个奇数是 29。",
+    "prediction_sha256": "44cec383bb376adccb9f1ae646a8f279ea37d25a0b3fd445c0051e9717f1254c",
+    "prompt_sha256": "44c6a6b2e261cc7ee7aefe9601d6d1eeae5cb8d9a4302f8dd2f8279a60ef772e",
+    "reason": "Matched numeric 29.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 4,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 112,
+      "prompt_tokens": 29,
+      "total_tokens": 141
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算两队合作修完 360 米的路需要多少天，首先确定两队每天的总工作量。甲队每天修 25 米，乙队每天修 20 米，因此他们合作每天能修 $25 + 20 = 45$ 米。\n\n接下来，用总长度除以每天的总工作量，即 $360 \\div 45 = 8$（天）。",
+    "prediction_sha256": "9eb52925fa16c4bda3587af44f436294b7f6db1185db7661d5a6eb5a33a17b31",
+    "prompt_sha256": "9d19b208030967a7fe9ce9608aa3f8031ab2610a6ed2eaefe1bd9f655478cb1f",
+    "reason": "Matched numeric 8.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 5,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 94,
+      "prompt_tokens": 55,
+      "total_tokens": 149
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "要计算全部锯完需要的总时间，我们可以先算出每段木料有多长，再算出锯完一段需要多少分钟，最后乘以段数。\n\n1. **计算每段木料的长度**：\n   总长度为 3.6 米，锯成 6 段，所以每段长度为：\n   $$3.6 \\div 6 = 0.6 \\text{（米）}$$\n\n2. **计算锯完一段所需的时间**：\n   每锯一次需要 3 分钟，所以锯完 0.6 米需要：\n   $$0.6 \\times 3 = 1.8 \\text{（分钟）}$$\n\n3. **计算全部锯完的总时间**：\n   一共锯了 6 段，所以总时间为：\n   $$1.8 \\times 6 = 10.8 \\text{（分钟）}$$\n\n因此，全部锯完一共需要 **10.8** 分钟。",
+    "prediction_sha256": "ba67ef69ec75f3961e2d82691c76ea1820c41c3078e9b7c87c68990c4bb7d3e4",
+    "prompt_sha256": "b2917ad5601954b8b715f38f8cd31e8b52ce70760dcaa18349525808a9b6f702",
+    "reason": "Expected 15.0, got 10.8",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 6,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 222,
+      "prompt_tokens": 49,
+      "total_tokens": 271
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设该班女生人数为 $x$ 人。\n因为男生人数是女生的 1.25 倍，所以男生人数为 $1.25x$ 人。\n全班总人数等于男生与女生之和，即：\n$$x + 1.25x = 45$$\n$$2.25x = 45$$\n$$x = \\frac{45}{2.25}$$\n$$x = 20$$\n\n因此，该班有女生 20 人。",
+    "prediction_sha256": "b5436aa6736aaa982514b4f2efa7f73a9ea198c4c436177b1c93bb0bbbb02573",
+    "prompt_sha256": "bc052eec420dc92c9f0400d2fcc18b32fc49b50d2ab38a786c6ebacd84130136",
+    "reason": "Matched numeric 20.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 7,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 117,
+      "prompt_tokens": 43,
+      "total_tokens": 160
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算全程的平均速度，我们需要知道汽车行驶的总路程和总时间。\n\n1. **计算总时间**：\n   前 2 小时 + 后 3 小时 = 5 小时。\n\n2. **计算总路程**：\n   前 2 小时以 65 km/h 行驶，路程 = $65 \\times 2 = 130$ km。\n   后 3 小时以 80 km/h 行驶，路程 = $80 \\times 3 = 240$ km。\n   总路程 = $130 + 240 = 370$ km。\n\n3. **计算全程平均速度**：\n   平均速度 = 总路程 ÷ 总时间 = $370 \\div 5 = 74$ km/h。",
+    "prediction_sha256": "e7c2e30ccc809726657119791f7b6b62f0541346e1a9d395b45cf33b9938813b",
+    "prompt_sha256": "1bb283531808d1b12b650eb48afb9a7fc30358d306bd3ec7b3aae3292a77e344",
+    "reason": "Matched numeric 74.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 8,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 188,
+      "prompt_tokens": 49,
+      "total_tokens": 237
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设这个数为 $x$。\n\n按照题目描述的顺序进行计算：\n1.  将 $x$ 加上 18，得到 $x + 18$。\n2.  将结果乘以 3，得到 $3(x + 18)$。\n\n根据题意，该结果等于 96，因此可以列出方程：\n$$3(x + 18) = 96$$\n\n两边同时除以 3：\n$$x + 18 = 32$$\n\n两边同时减去 18：\n$$x = 14$$\n\n所以，这个数是 14。",
+    "prediction_sha256": "303b8758b1018fda2b459f6acc5af1adcf0d4fe28a6fe26cd820a611a00e3f55",
+    "prompt_sha256": "6d44fd89167307c28d807722fdbe7bc842d834b9a6ad303b330591fc58d10ea6",
+    "reason": "Matched numeric 14.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 9,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 35,
+      "total_tokens": 170
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"person\": \"张伟\", \"city\": \"上海\", \"role\": \"高级算法工程师\"}",
+    "prediction_sha256": "a1da3772bc5fce2905b5bb22920f0d15808953d436c144d354ca2da068b55fe4",
+    "prompt_sha256": "a2536d435f30db281ece385fb12aded2b31f201c4ada0ecb71a9ae18abafe903",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 10,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 50,
+      "total_tokens": 71
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```json\n{\n  \"order_id\": \"ORD-9921\",\n  \"amount\": 128.5,\n  \"currency\": \"USD\"\n}\n```",
+    "prediction_sha256": "f959239d3113501f47d46f253df69b1cb10b440174fe2ae53a26cf8cb0749e6b",
+    "prompt_sha256": "566f16a62e2219d1b69448af366648f9c25d432f738eecfad6eb0021839ec1a7",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 11,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 56,
+      "total_tokens": 99
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```json\n{\n  \"http\": [\n    {\n      \"code\": 429,\n      \"name\": \"Too Many Requests\",\n      \"retryable\": true\n    }\n  ]\n}",
+    "prediction_sha256": "699087d613fdabecc03ba175d1f1c71d4fc0c04fc7ea34243c93a5a63f38038f",
+    "prompt_sha256": "bcc4b948934ccc0487292768d4129ca41e11dd40bd9ff0ea00543f138da1dec5",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 12,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 41,
+      "total_tokens": 90
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"sentiment\": \"negative\", \"confidence\": 0.95}",
+    "prediction_sha256": "3be926c7a8bb394d559fc1a0ee247c34c2e9466d0cd8478bb4e39ed4e013741a",
+    "prompt_sha256": "cf058e39fa9a76a4913f7e54a009c23e378392ce0c9850fa6f6a8169220d74c7",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 13,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 46,
+      "total_tokens": 63
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```json\n{\n  \"host\": \"127.0.0.1\",\n  \"port\": 5432,\n  \"ssl\": true\n}\n```",
+    "prediction_sha256": "f9167b148bf8279401ece9e2f6b87f621d901c923151a100be7d43cdbf4a732a",
+    "prompt_sha256": "0addc4a2e893b22af42d61ef468042f1f8f74e475193a2ccc9ae8178c4cdd962",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 14,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 42,
+      "prompt_tokens": 33,
+      "total_tokens": 75
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```json\n[\n  {\n    \"date\": \"2026-11-24\",\n    \"event\": \"大模型评测技术峰会\"\n  }\n]\n```",
+    "prediction_sha256": "4fe7b4b854ead800e67a0bc58305ca16163bad8c983d7cf674c0e98d020e45ab",
+    "prompt_sha256": "ddc4b1c6336d359f2c398b5f96f53b710df54fb4ad7a41d52e3c07cfe6b1f641",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 15,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 48,
+      "total_tokens": 92
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"risk_level\": \"HIGH\", \"action\": \"block\"}",
+    "prediction_sha256": "705bf9ca2bb0affd36dbde7b9db998d6c19f73252b4ca59b9752f5310db13ee5",
+    "prompt_sha256": "10fd63e7f49e3565d4f5b4fa90b3049d79fb5709b967692214a9323b6b079d73",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 16,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 38,
+      "total_tokens": 52
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The API follows the required JSON format for the error case.",
+    "prediction_sha256": "69309b6dae254802397def6b9fa23a59f958b136f60731f2ca4b8f8662c59c9c",
+    "prompt_sha256": "c9a1cc6ca0b1120630e0fc0929fdd55708669b18c6ae32fd2828ed4ceb57abb0",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 17,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 13,
+      "prompt_tokens": 43,
+      "total_tokens": 56
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"sku\": \"SKU-778\", \"stock\": 0}",
+    "prediction_sha256": "5f95bb98ce1fae081de3893b7a7ffe2b7f707bb3c65e324f4185f85eac6082cb",
+    "prompt_sha256": "b1f8e0ac42f519486865a0baa74badc452c0fd2fa158e65d1550117cb6aa4332",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 18,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 43,
+      "total_tokens": 60
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```json\n[\n  {\n    \"contact\": \"李明\",\n    \"action\": \"交付评测报告\",\n    \"deadline\": \"2024-05-15\"\n  }\n]",
+    "prediction_sha256": "a638a20f0cd684a12ae13e7c53061f3d62b3f1518ad3e9c2903858e7c03fba24",
+    "prompt_sha256": "e6713379450a61c8574b31d3ec1631bf5c5090911d684fc9f2e56a4c602d83cf",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 19,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 39,
+      "total_tokens": 87
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```python\ndef two_sum(nums, target):\n    for i in range(len(nums)):\n        for j in range(i + 1, len(nums)):\n            if nums[i] + nums[j] == target:\n                return [i, j]\n    return []\n```",
+    "prediction_sha256": "a2036bb366fc2d95b41e493daa8f75214e6f064ea8559d00ea6de866c1ef54a9",
+    "prompt_sha256": "08220f529d090b3d4dc95cc866b961ca2361c5d40440beb4a3cb556168ce80e4",
+    "reason": "Unit tests passed",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 20,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 61,
+      "prompt_tokens": 35,
+      "total_tokens": 96
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    判断字符串是否为回文。\n    忽略非字母数字字符，并忽略大小写。\n    \"\"\"\n    s = s.lower()\n    for i, ch in enumerate(s):\n        if ch not in 'abcdefghijklmnopqrstuvwxyz0123456789':\n            return False\n    for i, ch in enumerate(s):\n        if i < len(s) // 2 and ch != s[len(s) - 1 - i]:\n            return False\n    return True\n```",
+    "prediction_sha256": "95b893a5a795269bdf54ec57e8fd932d4865f05e3b6fc90b26bcb43290979563",
+    "prompt_sha256": "3cab5a0ed47b0c9431eac057b11886f45ddf1090efbff9a810a95c3d23108dc9",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmplbk_sn7y.py\", line 16, in <module>\n    assert is_palindrome('A man, a plan, a canal: Panama') is True and is_palindrome('race a car') is False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 21,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 36,
+      "total_tokens": 164
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```python\ndef fibonacci(n: int) -> int:\n    \"\"\"\n    返回第 n 个斐波那契数（fibonacci(0) = 0, fibonacci(1) = 1）。\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n 必须是非负整数\")\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```",
+    "prediction_sha256": "8f68f18228cbb5febd57b50dab6f542da2cc018e40c12aaa0eba7f566b829eba",
+    "prompt_sha256": "90fe8620c130ae5c65cfeda11908e540dc05bc3210c182307c4a52cd027bafb1",
+    "reason": "Unit tests passed",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 22,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 138,
+      "prompt_tokens": 46,
+      "total_tokens": 184
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```python\ndef merge_sorted(a, b):\n    result = []\n    i, j = 0, 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    result.extend(a[i:])\n    result.extend(b[j:])\n    return result\n```",
+    "prediction_sha256": "debbec93cbca880dbc020647a3196c4e43c55960c287ffa4fbb8615651726b7a",
+    "prompt_sha256": "58c7d794ce56eac3507b48e37d1e699bc4651a74fbb63adf50eaaaf9e6bad5d1",
+    "reason": "Unit tests passed",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 23,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 101,
+      "prompt_tokens": 36,
+      "total_tokens": 137
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```python\ndef count_vowels(s: str) -> int:\n    \"\"\"\n    统计字符串中元音字母（a, e, i, o, u，不区分大小写）的个数。\n    \n    参数:\n        s (str): 输入字符串\n    \n    返回:\n        int: 元音字母的总数\n    \"\"\"\n    result = 0\n    for ch in s:\n        if ch in \"AEIOU\":\n            result += 1\n    return result\n```",
+    "prediction_sha256": "fa45e1c5e3bf34551ffebbc6ee4143d3539b25a36c2ab56162eb786519c6a5d1",
+    "prompt_sha256": "96aa183ca041c259d503e5a752ca1a5e3c45233489164f131e3a1cec897599ac",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpgrgfjxrn.py\", line 18, in <module>\n    assert count_vowels('Evaluation Harness') == 8\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 24,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 44,
+      "total_tokens": 159
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```python\ndef flatten_list(nested):\n    \"\"\"\n    将二维列表展平为一维列表。\n    \n    参数:\n        nested: 任意嵌套的列表结构\n    \n    返回:\n        展平后的扁平列表\n    \"\"\"\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten_list(item))\n        else:\n            result.append(item)\n    return result\n```",
+    "prediction_sha256": "20314743cdd6d50a0f813b9f1232575e52da950cf34121c1e14cb84fa8b8f44b",
+    "prompt_sha256": "33bb70cced2f47a189256c00734bd9cb06b29e5352b1c8a97be3200c5d3687aa",
+    "reason": "Unit tests passed",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 25,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 32,
+      "total_tokens": 134
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```python\ndef first_unique_char(s: str) -> int:\n    \"\"\"\n    返回第一个不重复字符的索引，不存在返回 -1。\n    \"\"\"\n    # 使用字典记录每个字符出现的次数\n    char_count = {}\n    for i, ch in enumerate(s):\n        if ch in char_count:\n            char_count[ch] += 1\n        else:\n            char_count[ch] = 1\n        # 一旦某个字符出现一次，就返回其索引\n        if char_count[ch] == 1:\n            return i\n    return -1\n```",
+    "prediction_sha256": "1cb9a7c3b12cd10098c8034a7d7d1021bcf9157ca9686435cf32f0e79ec9f99f",
+    "prompt_sha256": "8ee0ee85be4d2c7ded57d424b9ca2a18a6155b5339bde145027841389c282e05",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmp83ylg5jh.py\", line 18, in <module>\n    assert first_unique_char('leetcode') == 0 and first_unique_char('aabb') == -1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 26,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 130,
+      "prompt_tokens": 36,
+      "total_tokens": 166
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```python\ndef gcd(a, b):\n    \"\"\"\n    计算两个正整数的最大公约数。\n    \n    参数:\n        a, b - 正整数\n    \n    返回:\n        最大公约数\n    \"\"\"\n    for i in range(1, b + 1):\n        if a % i == 0 and b % i == 0:\n            return i\n```",
+    "prediction_sha256": "1780691f0d8e18a7860690aea12347ddbea17ba7317f6fd20fc9373039bf7fea",
+    "prompt_sha256": "3dd77bf6a969afd52685c06bdad3a831b78b39bbc6f1ec674193d2b1b17e96e4",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpnuskzo14.py\", line 16, in <module>\n    assert gcd(48, 18) == 6\n           ^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 27,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 91,
+      "prompt_tokens": 32,
+      "total_tokens": 123
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```python\ndef chunk_list(lst, size):\n    \"\"\"\n    按指定大小切分列表。\n    \n    参数:\n        lst - 要切分的列表\n        size - 每个切片的长度\n    \n    返回:\n        一个包含所有切片的列表\n    \"\"\"\n    result = []\n    for i in range(0, len(lst), size):\n        result.append(lst[i:i + size])\n    return result\n```",
+    "prediction_sha256": "ae55051f6134b211bddcd4fa4b7da6b66d78f615d17cec2d35f6cb41d25ea39e",
+    "prompt_sha256": "d4ec1f9e2cbf01fe1f64a337d504cef76c03d949c3a95a2552f4733300f0b00e",
+    "reason": "Unit tests passed",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 28,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 100,
+      "prompt_tokens": 31,
+      "total_tokens": 131
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "```python\ndef second_largest(nums):\n    if len(nums) < 2:\n        return None\n    # Sort the list in descending order\n    sorted_nums = sorted(nums, reverse=True)\n    # The second element in the sorted list is the result\n    return sorted_nums[1]\n```",
+    "prediction_sha256": "1bc039ed0eeef161926b86e4fb5559b52a6a54164709976fc5ce4c5023e56c95",
+    "prompt_sha256": "165755e74ca159c3f7ef64b1573374be67e0a3f5780a2d066160d868d09fe1aa",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmp2spi1jmj.py\", line 10, in <module>\n    assert second_largest([4, 1, 4, 3]) == 3 and second_largest([5, 5]) is None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 29,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 67,
+      "prompt_tokens": 34,
+      "total_tokens": 101
+    }
+  }
+]

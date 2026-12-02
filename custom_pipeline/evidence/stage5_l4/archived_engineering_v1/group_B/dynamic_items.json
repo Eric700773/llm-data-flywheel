@@ -1,0 +1,602 @@
+[
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "240",
+    "prediction_sha256": "6af1f692e9496c6d0b668316eccb93276ae6b6774fa728aac31ff40a38318760",
+    "prompt_sha256": "0845d98e9c0e4ac67fd57813ccda3cb46e5ee6ec2ff7b5ff1b1356254add3c29",
+    "reason": "Expected 216.0, got 240.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 0,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 75,
+      "total_tokens": 79
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算两人相遇所需的时间，首先确定他们的相对速度。由于林宇和苏晴相向而行，他们的合速度为两者之和：$4.5 + 6 = 10.5$（千米/小时）。总距离为 42 千米，因此相遇时间等于总距离除以合速度，即 $42 \\div 10.5 = 4$（小时）。",
+    "prediction_sha256": "26e9c7817e2130808d7292809814eb34238a2fe99bfab9e0230747db57a5d2be",
+    "prompt_sha256": "b2292820c206b51fb5a55152b999a897c4158fdbc940c8ae1efbf8e39324f35f",
+    "reason": "Matched numeric 4.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 1,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 87,
+      "prompt_tokens": 76,
+      "total_tokens": 163
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设长方形的长为 $L$ 米，宽为 $W$ 米。根据题意，周长 $C = 280$ 米，长比宽多 20 米，即 $L = W + 20$。\n\n长方形周长公式为 $C = 2 \\times (L + W)$。将 $L = W + 20$ 代入公式：\n$$280 = 2 \\times [(W + 20) + W]$$\n$$280 = 2 \\times [2W + 20]$$\n$$140 = 2W + 20$$\n$$120 = 2W$$\n$$W = 60$$\n\n将 $W = 60$ 代入 $L = W + 20$ 得：\n$$L = 60 + 20 = 80$$\n\n因此，长方形的长为 80 米，宽为 60 米。面积 $A = L \\times W = 80 \\times 60 = 4800$ 平方米。",
+    "prediction_sha256": "7c656dd3d584e702ad70c160d737489058dbca9a576d2128210667a81ec91b46",
+    "prompt_sha256": "20c5f67f7b47ac22ec9ca2a1ade63fc524413f4329e0a76e164518262c76cc86",
+    "reason": "Matched numeric 4800.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 2,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 245,
+      "prompt_tokens": 59,
+      "total_tokens": 304
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "商品原价为 500 元，先按 10% 的比率涨价，则涨价后的价格为 $500 \\times (1 + 10\\%) = 500 \\times 1.1 = 550$ 元。随后按 8 折出售，即乘以 0.8，最终售价为 $550 \\times 0.8 = 440$ 元。",
+    "prediction_sha256": "4a713d55832f9333a6c5df34f0041b3879372a8f8ba1a8b5847fd06c828757ed",
+    "prompt_sha256": "0a4bc135824a473403a760e0d59ff7debef38999ca323290301901d7edb5b715",
+    "reason": "Matched numeric 440.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 3,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 55,
+      "total_tokens": 151
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "连续三个奇数的和为 81，设这三个奇数按从小到大的顺序为 $a$、$a+2$ 和 $a+4$。  \n根据奇数序列的规律，这三个数可表示为 $2n-1$、$2n+1$ 和 $2n+3$。  \n它们的和为 $(2n-1) + (2n+1) + (2n+3) = 6n + 3$。  \n令 $6n + 3 = 81$，解得 $6n = 78$，即 $n = 13$。  \n因此，最大的那个奇数为 $2n+3 = 2 \\times 13 + 3 = 29$。",
+    "prediction_sha256": "ca778f683d178421ff9c43167042a3272c80baca922ea1ee50027a460f171e74",
+    "prompt_sha256": "2fdb25d71c89d4c69299369e9d669a8167e344363ce9ac0c68bf0502bee3e1f7",
+    "reason": "Matched numeric 29.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 4,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 49,
+      "total_tokens": 218
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算两队合作修完 360 米道路所需的天数，首先确定甲队和乙队各自的工作效率。甲队每天修 25 米，乙队每天修 20 米，因此两队每天的总施工量为 $25 + 20 = 45$ 米。接下来，用总路程除以每天的总施工量，即 $360 \\div 45 = 8$ 天。",
+    "prediction_sha256": "2e970ffedf33fbde9d8d2114f8b64137fc7e59c70c917880ba54587223c6b2c0",
+    "prompt_sha256": "1a397fba5390bd9a6a016ca2e9636bfde31f8d46a575b24d2c5f781f4a096c2f",
+    "reason": "Matched numeric 8.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 5,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 97,
+      "prompt_tokens": 71,
+      "total_tokens": 168
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算完成所有锯切所需的总时间，首先确定需要锯多少次。将 3.6 米的木料分成 6 段，每段长度为 $3.6 \\div 6 = 0.6$ 米。因为每锯一次会产生一个切口，6 段木料需要 5 个切口，所以一共需要锯 5 次。已知每锯一次需要 3 分钟，因此总时间为 $5 \\times 3 = 15$ 分钟。",
+    "prediction_sha256": "40a67da81b5fb16a7e03eb3301d135e923437a4c78351e5caf26d99bb5b74b7d",
+    "prompt_sha256": "62f18ab42cf4c1451aa81d5913fff36de1f25c446944ff56a7d2394757198730",
+    "reason": "Matched numeric 15.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 6,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 65,
+      "total_tokens": 173
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "该班共有女生 36 人。",
+    "prediction_sha256": "8e9723e45f77f6fe91649e897f1e26a1e642115081fcc65c5bb21b068570a5bc",
+    "prompt_sha256": "3bd4d760032547a76b2d78749f9380fe0ba8fe7acafb5d5d5b8a3da045ca582d",
+    "reason": "Expected 20.0, got 36.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 7,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 63,
+      "total_tokens": 74
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算全程的平均速度，我们需要知道汽车行驶的总距离和总时间。\n\n首先，计算前 2 小时行驶的距离。已知平均速度为 65 km/h，根据公式 $距离 = 速度 \\times 时间$，可得：\n$$65 \\, \\text{km/h} \\times 2 \\, \\text{h} = 130 \\, \\text{km}$$\n\n接着，计算后 3 小时行驶的距离。已知平均速度为 80 km/h，同样应用公式：\n$$80 \\, \\text{km/h} \\times 3 \\, \\text{h} = 240 \\, \\text{km}$$\n\n将两段距离相加，得到全程的总距离：\n$$130 \\, \\text{km} + 240 \\, \\text{km} = 370 \\, \\text{km}$$\n\n全程的总时间为前 2 小时加上后 3 小时，即：\n$$2 \\, \\text{h} + 3 \\, \\text{h} = 5 \\, \\text{h}$$\n\n最后，用总距离除以总时间得到平均速度：\n$$370 \\, \\text{km} \\div 5 \\, \\text{h} = 74 \\, \\text{km/h}$$",
+    "prediction_sha256": "531cabec3acdf58d33963bde9f78680bded81461486bf8976db9c9e2ebd4902f",
+    "prompt_sha256": "30d68ea4f8d000f55690fb3e39b99f7967c644ae9cad92b6d8a8cda3b07f6729",
+    "reason": "Matched numeric 74.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 8,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 300,
+      "prompt_tokens": 65,
+      "total_tokens": 365
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设该数为 $x$。按照题目要求，将 $x$ 加上 18 后乘以 3，结果等于 96，即：\n$$3 \\times (x + 18) = 96$$\n\n两边同时除以 3，得：\n$$x + 18 = 32$$\n\n再减去 18，得：\n$$x = 14$$",
+    "prediction_sha256": "7ad8a8de29cbac699596c74ef178b62c17994fda9bae68e55169721fba132164",
+    "prompt_sha256": "4ca177f189abe3ded872bccb1f89e833be708de5d1550aa9e59a2d80272bfc3a",
+    "reason": "Matched numeric 14.0",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 9,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 90,
+      "prompt_tokens": 55,
+      "total_tokens": 145
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The contact for Zhang Wei follows the audit trace.",
+    "prediction_sha256": "fe95b071b90c38c88e0f0500c253ef89582aa80a64e0b529258e26da9f425ab2",
+    "prompt_sha256": "6b43d9852d88dac915604d213364b67008c7830c016c4c8a30f54fedf0f348fb",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 10,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 66,
+      "total_tokens": 77
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"order_id\": \"ORD-9921\", \"amount\": 128.5, \"currency\": \"USD\"}",
+    "prediction_sha256": "c30732748f972fd15669de3c73efc6f7978e94a8f7c88066ba5bcf4669e12610",
+    "prompt_sha256": "e0143ccf724e525155f3caf617255a2bd4073eeb7e224df73e5f53ad17bdde5a",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 11,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 29,
+      "prompt_tokens": 76,
+      "total_tokens": 105
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"code\": 429, \"name\": \"Too Many Requests\", \"retryable\": true}",
+    "prediction_sha256": "eb3a1aa67fa5027972579f4653f7ac7510640a9f74a9e0f78ed78361348dc759",
+    "prompt_sha256": "821f1925aa82c1a75a96f803718e8cf403e8acdb9d2b5a9de706acd6c85adf08",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 12,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 61,
+      "total_tokens": 84
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The contact [EMAIL_REDACTED] for the order [EMAIL_REDACTED] follows the trace.",
+    "prediction_sha256": "22f5316b88296fc4a1d76bb47bc56e102c5da211e378b4a9e9d436933db2d69f",
+    "prompt_sha256": "f3aaa9a9f5ece45a08de4e71b5ab2e7342073f94b3c7bf35545fe82e605631af",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 13,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 66,
+      "total_tokens": 90
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The database connection is configured with host [EMAIL_REDACTED], port 5432, and SSL enabled.",
+    "prediction_sha256": "1182d10094ff41ce08ab54e41fff0e5c14de1eac70a538df1d791fe5f1ffb295",
+    "prompt_sha256": "7c4e3b5e618bb374f6ac5756e3d64ca1a10e055693e75d45c41ca5b3d61427bf",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 14,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 26,
+      "prompt_tokens": 53,
+      "total_tokens": 79
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"date\":\"2026-11-24\",\"event\":\"大模型评测技术峰会\"}",
+    "prediction_sha256": "5ee8d5f0c30b3433d6234a1db7d61e845d012f24931d846c66bc44abd8840a7d",
+    "prompt_sha256": "51eb7c002e9a11374a7d046e49cfbf9e3e005923369140a9d66fb5005a1f2261",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 15,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 68,
+      "total_tokens": 91
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"risk_level\": \"HIGH\", \"action\": \"BLOCK\"}",
+    "prediction_sha256": "b44278c0e68676224876ac0e085386fb8d7793537224dba8a884fbb82b22677f",
+    "prompt_sha256": "cb308d5c1a671a02c97152940ba2f07f43a98b8efa702364713c5685af039e8f",
+    "reason": "Valid JSON structure",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 16,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 58,
+      "total_tokens": 72
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The API follows the required JSON format for the error.",
+    "prediction_sha256": "85172829b280347dba30a58255e578059b6563e4d15a4c92f19cfb496b8bbfe3",
+    "prompt_sha256": "139acfdfe4b0dd303ddf273df9c31e39e7325562ce8793cb8857b6e2a906bb07",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 17,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 63,
+      "total_tokens": 75
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The supplied inventory for item SKU-778 shows a remainder of 0 units.",
+    "prediction_sha256": "30e637c6adb4044a1218d3d91734d490ae3ad544ae779e42bde210f27e0e3e24",
+    "prompt_sha256": "25571799962d673024d7b741d04df1337b8fc2ce039a4254eac0c307652c2817",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 18,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 19,
+      "prompt_tokens": 59,
+      "total_tokens": 78
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The meeting concluded that the contact for this case is Li Ming, with a deadline for the audit trace for this week.",
+    "prediction_sha256": "a25ee7093ebb0eecac3af48376e9d2ca9e65646505f4db0f977cad712d5f60d5",
+    "prompt_sha256": "15d495267e73be41552ecc58464d41115d54cb2e0e8c1fc98b913b0572496881",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 19,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 25,
+      "prompt_tokens": 55,
+      "total_tokens": 80
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "For the given problem, the function follows the standard O(n) time‑complexity solution.",
+    "prediction_sha256": "71f075cecfa48ac80d479b384d4c53c4b4f611699da371358e9db79c29e68953",
+    "prompt_sha256": "6c5306a9576528ca96934f62b6fbe4d695709e458296127b7fee44f576b97bd5",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpj1wa6amu.py\", line 1\n    For the given problem, the function follows the standard O(n) time‑complexity solution.\n                                                                      ^\nSyntaxError: invalid character '‑' (U+2011)\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 20,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 55,
+      "total_tokens": 75
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function `is_palindrome` follows the required steps:\n\n1. Import the `re` module for regular‑expression matching.\n2. Define the function `is_palindrome` that receives a string `s`.\n3. Convert the input to a case‑insensitive string and remove all non‑字母数字 characters.\n4. Use `re.sub` with the pattern `[A‑Za‑z0‑9]` to keep only letters and digits.\n5. Apply `re.match` to the resulting string to verify it matches its reverse.\n6. Return the result of the match.",
+    "prediction_sha256": "5a59ddd51814a39389afb742eed47c8870dd810733ef1c7994308a0c54c08578",
+    "prompt_sha256": "bc4f919a9208dabaf36b9419e70b071c7a105c38bf1893e7b1bb26483ef13433",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpz56vxhnh.py\", line 3\n    1. Import the `re` module for regular‑expression matching.\n                                         ^\nSyntaxError: invalid character '‑' (U+2011)\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 21,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 127,
+      "prompt_tokens": 52,
+      "total_tokens": 179
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function follows the standard recurrence for the Fibonacci sequence where f(0) = 0, f(1) = 1, and f(n) = f(n‑1) + f(n‑2) for n ≥ 2.",
+    "prediction_sha256": "b5b21af06c34d924a90b20802996b7be48b0a4676f5f65b614f99b8e1a84b6e9",
+    "prompt_sha256": "4d09d641bb5a02b8a21d5ff2da4d9ced90e8c2fb2a755d180927caf97114d909",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmp254phk9x.py\", line 1\n    The function follows the standard recurrence for the Fibonacci sequence where f(0) = 0, f(1) = 1, and f(n) = f(n‑1) + f(n‑2) for n ≥ 2.\n                                                                                                                    ^\nSynta",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 22,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 50,
+      "prompt_tokens": 62,
+      "total_tokens": 112
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function `merge_sorted` follows the standard algorithm for merging two sorted lists into a single sorted result.",
+    "prediction_sha256": "86ca0d482f29b2ab51189616519c65217b5a482b7a0cbbca9e1f6688d426e700",
+    "prompt_sha256": "1a017b7a9846bb3cbbe0b715b0cf0f1b8659881af8c02f2d195afb5d69f09230",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmplvgavfc0.py\", line 1\n    The function `merge_sorted` follows the standard algorithm for merging two sorted lists into a single sorted result.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 23,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 52,
+      "total_tokens": 74
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function `count_vowels(s)` follows the required result for the given input.",
+    "prediction_sha256": "06f865140a696de52a3e4d06d7ed3bca25b780fcd97eb2f480d55339c1d85b75",
+    "prompt_sha256": "32f02ce54f8ea63af83518fcd23c3e507dbebe1b6a821dfa99e9fd83a0634f92",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmp138ms1t9.py\", line 1\n    The function `count_vowels(s)` follows the required result for the given input.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 24,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 19,
+      "prompt_tokens": 64,
+      "total_tokens": 83
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function `flatten_list` takes a nested list and returns a single flat list containing all elements in the order they appear.",
+    "prediction_sha256": "1367a1b2dc7653b9901cf562405ee4ee97cde2dc51e21eba89e01aaa66a34cec",
+    "prompt_sha256": "c87483e2a93d12324dc48edeaa9002d49fe17df7c22924e6edfe70d9e995ea2c",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmp6rgg8zal.py\", line 1\n    The function `flatten_list` takes a nested list and returns a single flat list containing all elements in the order they appear.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 25,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 26,
+      "prompt_tokens": 52,
+      "total_tokens": 78
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function follows the required trace for the given input.",
+    "prediction_sha256": "dcbaea60a11aa5cc4fab4b43edc8178fb5e0b97504686cf7f90d7a7cfaaa215a",
+    "prompt_sha256": "dc804af9200bf24f389d917fc71602c4a0e4cd4c53eab7acd15d2b70ee132652",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpc3_ml2ve.py\", line 1\n    The function follows the required trace for the given input.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 26,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 52,
+      "total_tokens": 64
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function `gcd` follows the Euclidean algorithm for positive integers.",
+    "prediction_sha256": "366c21014da7b18f2b52ebb89eefcdcde72b60665008436d35f2dbcabccfe34a",
+    "prompt_sha256": "ddf1cf6b2ee6c554fa6995cb64ee9041b7e059b6b73408c111142a93a866a0c4",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpikz4kb0e.py\", line 1\n    The function `gcd` follows the Euclidean algorithm for positive integers.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 27,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 52,
+      "total_tokens": 67
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function `chunk_list` follows the specified size for each chunk.",
+    "prediction_sha256": "1243fcbc1d4087fd74e83a9795e657b993fae7fdd4b17f909e7d212d76830c47",
+    "prompt_sha256": "13b766fc471cada3855c6d78a381f333eedf9d18c3f2d1a0c0d8b889532e41d3",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpggj0d5d9.py\", line 1\n    The function `chunk_list` follows the specified size for each chunk.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 28,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 51,
+      "total_tokens": 66
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The function follows the required steps for the audit trace.",
+    "prediction_sha256": "b2b0e01ccf1785ac6bc3d8bc7e7d2f4ff108745cc2dcb1d113f58c9f48973d15",
+    "prompt_sha256": "ebd1d841140f81bb7b469d99b70fd67892ed367d292ba28038f402219edcd7d8",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpqef7qd41.py\", line 1\n    The function follows the required steps for the audit trace.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 29,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 50,
+      "total_tokens": 62
+    }
+  }
+]

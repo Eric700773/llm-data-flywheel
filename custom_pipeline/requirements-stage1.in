@@ -1,0 +1,32 @@
+# Explicit runtime dependencies for the Stage 1 text-only recipe.
+# Data-Juicer is executed from the locked source checkout; no optional extras
+# (generic, nlp, vision, audio, distributed, ai_services, tools) are installed.
+
+datasets>=4.7.0
+fsspec>=2026.1.0
+pandas
+numpy>=1.26.4
+loguru
+tqdm
+jsonargparse[signatures]
+jsonlines
+zstandard
+lz4
+multiprocess==0.70.16
+dill==0.3.8
+psutil
+pydantic>=2.0
+httpx
+aiohttp
+emoji==2.2.0
+tabulate
+beautifulsoup4
+Pillow
+mwparserfromhell
+regex
+tomli
+tomli-w
+requests
+wget
+gitpython
+dep-logic

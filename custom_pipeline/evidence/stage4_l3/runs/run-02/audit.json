@@ -1,0 +1,153 @@
+{
+  "diversity": {
+    "after": {
+      "partition": {
+        "counts": [
+          108,
+          5,
+          30,
+          138,
+          3,
+          32,
+          28,
+          107,
+          33,
+          30,
+          20,
+          146,
+          24,
+          177,
+          27,
+          83,
+          77,
+          26,
+          27,
+          91,
+          47,
+          25,
+          26,
+          21,
+          31,
+          22,
+          36,
+          89,
+          18,
+          73,
+          56,
+          120
+        ],
+        "effective_partitions": 23.87642773,
+        "entropy": 3.17289168,
+        "normalized_entropy": 0.91550302
+      },
+      "vendi": {
+        "rank": 384,
+        "score": 1.34336317,
+        "spectral_entropy": 0.2951763
+      }
+    },
+    "before": {
+      "partition": {
+        "counts": [
+          100,
+          202,
+          656,
+          120,
+          120,
+          96,
+          96,
+          119,
+          84,
+          511,
+          112,
+          169,
+          151,
+          147,
+          111,
+          536,
+          335,
+          96,
+          120,
+          557,
+          118,
+          625,
+          315,
+          110,
+          96,
+          96,
+          116,
+          557,
+          439,
+          449,
+          529,
+          112
+        ],
+        "effective_partitions": 24.44987667,
+        "entropy": 3.19662517,
+        "normalized_entropy": 0.92235106
+      },
+      "vendi": {
+        "rank": 384,
+        "score": 1.31599566,
+        "spectral_entropy": 0.27459354
+      }
+    }
+  },
+  "ifd": {
+    "definition": "exp(NLL(response|prompt)-NLL(response))",
+    "distribution": {
+      "max": 1.65160247,
+      "mean": 0.99474657,
+      "median": 0.98795553,
+      "min": 0.63489847,
+      "p25": 0.9057666,
+      "p75": 1.07541723
+    },
+    "kept_records": 4295,
+    "rejected_records": 3705,
+    "rejection_rate": 0.463125,
+    "threshold": 1.0
+  },
+  "input": {
+    "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-01/outputs/sft.jsonl",
+    "records": 8000,
+    "sha256": "b1ed7e0ba1101c8a9b291b3d1fed3c7ad69a8f56c39cf1c74824788578a36285"
+  },
+  "limitations": [
+    "Input is a deterministic synthetic SFT fixture with repeated templates.",
+    "Intrinsic metrics do not prove downstream model quality.",
+    "L4 controlled ablation is required before claiming training benefit."
+  ],
+  "outputs": {
+    "scores": {
+      "path": "scores.jsonl",
+      "records": 8000,
+      "sha256": "2150a82139df1ef3aefa542551fdc4e6a50199b86494c0f1bc770a0402b6e58d"
+    },
+    "selected": {
+      "path": "selected.jsonl",
+      "records": 1776,
+      "sha256": "dc2097864a37afda0e9532ff04775a8ea395aa0371d78daedbd673225a2d965c"
+    }
+  },
+  "proxy_model": {
+    "max_length": 192,
+    "model_sha256": "419f6a0fe721ce9f41f35512347c58132b2e178310454231ca6ec04ff5029445",
+    "name": "Xenova/gpt2",
+    "revision": "bf2c7f02e0b826c60d03af341171bde20893da66",
+    "tokenizer_sha256": "bf29bb3c27ce3d0ad5bcf3de258bd0e2a607c6f3154b0a0c7f1ffdee94a53ed9"
+  },
+  "repr_filter": {
+    "evaluated_records": 4295,
+    "max_cosine_similarity": 0.99,
+    "selected_records": 1776,
+    "strategy": "descending_ifd_then_greedy_max_cosine",
+    "target_size": 2000
+  },
+  "rule_intersections": {
+    "ifd_rejected": 3705,
+    "repr_rejected_from_ifd_valid_pool": 2519,
+    "selected": 1776
+  },
+  "status": "completed"
+}

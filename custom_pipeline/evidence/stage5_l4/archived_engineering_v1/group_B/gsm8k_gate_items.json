@@ -1,0 +1,182 @@
+[
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "52",
+    "prediction": "The ducks lay 16 eggs per day.\nFor the eggs, the ducks produce 16 * $2 = $<<16*2=32>>32.\nFor the muffins, the family buys 4 * $5 = $<<4*5=20>>20.\nThe total for the day is $32 + $20 = $<<32+20=52>>52.",
+    "prediction_sha256": "426c822e58556f39df76f3c1a148121983976184cc21668af4cf1543db239371",
+    "request_messages_sha256": "39c9e72da17ff187c86d7a5994966b150b96c20ad609f5a15cb5718fe8038ae8",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 0,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "18",
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 964,
+      "total_tokens": 1059
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": true,
+    "flexible_value": "3",
+    "prediction": "The total number of bolts required for the robe is 2 for the blue fiber plus half of that for the white fiber, which equals 2 + 1 = <<2+1=3>>3 bolts.",
+    "prediction_sha256": "f6ab7ee38b635d13a88e8fdf7e100dcda00a127153ac5a2525166241a439b0c7",
+    "request_messages_sha256": "2cb536f04946495d9f23de6846a5757292df6dda4606dd8566433758e26d6d03",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 1,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "3",
+    "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 1518,
+      "total_tokens": 1562
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "65000",
+    "prediction": "The total cost of the house and repairs is $80,000 + $50,000 = $<<80000+50000=130000>>130,000.\nThe value increase from the 150% profit is $130,000 * 1.5 = $<<130000*1.5=195000>>195,000.\nHis profit is $195,000 - $130,000 = $<<195000-130000=65000>>65,000.",
+    "prediction_sha256": "addf47d9347475b27fcd0dd04772747830848b39a4ae348c1370c52ec7252001",
+    "request_messages_sha256": "3e0a96e0d989ccbb1aac196b24a9d49942790ec2c31b995754ba1f68c8a8dfeb",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 2,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "70000",
+    "usage": {
+      "completion_tokens": 161,
+      "prompt_tokens": 710,
+      "total_tokens": 871
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": true,
+    "flexible_value": "540",
+    "prediction": "James runs 3 sprints each for 3 weeks, which equals 3 * 3 = <<3*3=9>>9 sprints.\nEach sprint is 60 meters, so the total distance is 60 * 9 = <<60*9=540>>540 meters.",
+    "prediction_sha256": "c189653e59acfbb619ebf613962059a86c54df41ebac337a41af15f3dd1b5617",
+    "request_messages_sha256": "41963a88aac1308b4ebb489c34b91227e56fb86a402c662d5b7f8144529e30e7",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 3,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "540",
+    "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 745,
+      "total_tokens": 813
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "800",
+    "prediction": "For the first meal, Wendi gives 15 cups of feed to each of the 20 chickens, which totals 15 * 20 = <<15*20=300>>300 cups.\nFor the second meal, she gives 25 cups to each of the 20 chickens, which totals 25 * 20 = <<25*20=500>>500 cups.\nFor the final meal, she needs to give the same amount as the first two meals combined, so the total for the final meal is 300 + 500 = <<300+500=800>>800 cups.",
+    "prediction_sha256": "4b7194eda3dc3840ebaae566c251a358ba73c56e0bb45e3e0b7dddd8770ce71b",
+    "request_messages_sha256": "f7f9de9efaa2da7e9dc0868f1c1964c3e826e15c36a898149d37cf8cfdbe73c8",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 4,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "20",
+    "usage": {
+      "completion_tokens": 153,
+      "prompt_tokens": 1071,
+      "total_tokens": 1224
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "85",
+    "prediction": "The first glass costs $5.\nThe second glass costs 60% of $5, which is $3.\nThe third glass also costs $3.\nThe fourth, fifth, sixth, seventh, eighth, and ninth glasses all cost $3 each.\nThe tenth glass costs $5.\nThe total cost for the first ten glasses is $5 + 9 * $3 = $36.\nThe eleventh through the fourteenth glasses all cost $5 each.\nThe total cost for the first fourteen glasses is 14 * $5 = $70.\nThe fifteenth, sixteenth, and seventeenth glasses all cost $5 each.\nThe total cost for the first seventeen glasses is 17 * $5 = $85.",
+    "prediction_sha256": "73237e7f761e2f0b4e948590dcdf484add4c2f732e3ea446b9a69ba61b750bd1",
+    "request_messages_sha256": "a06ce4240d6a2db073116c405c8c968a2619f357ccb65fe45aaee490d27870e3",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 5,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "64",
+    "usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 1017,
+      "total_tokens": 1179
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": true,
+    "flexible_value": "260",
+    "prediction": "For the 20 sheep in Seattle, Charleston has 4 x 20 = <<4*20=80>>80 sheep.\nToulouse has 2 x 80 = <<2*80=160>>160 sheep.\nThe total number of sheep for all three is 20 + 80 + 160 = <<20+80+160=260>>260.",
+    "prediction_sha256": "25217a4e02383801ff8772190ba2a4ccde594579915f87a4b511a6cd4731488e",
+    "request_messages_sha256": "98e94e1ac9bd4e604d7702e1e48d4386c29069357701fe442831862698dc944f",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 6,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "260",
+    "usage": {
+      "completion_tokens": 100,
+      "prompt_tokens": 1048,
+      "total_tokens": 1148
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "120",
+    "prediction": "The normal download time for 200 GB is 200 / 2 = <<200/2=100>>100 minutes.\nThe restart takes 20 minutes, so the total time is 100 + 20 = <<100+20=120>>120 minutes.",
+    "prediction_sha256": "2331987e5c9b39e0c5251ef7153bc310f06722bb67efa8c29cfbea70f8f3f2e1",
+    "request_messages_sha256": "9a7bae9bcfb4f58ff8f3e66461f159710d9289f621da1e1d62c8252f19d7d271",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 7,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "160",
+    "usage": {
+      "completion_tokens": 76,
+      "prompt_tokens": 1288,
+      "total_tokens": 1364
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "315",
+    "prediction": "John drives for the first 3 hours at 60 mph, which covers a distance of 60 x 3 = 180 miles.\nAfter that, he spends the first 2 hours in traffic, so the distance covered during that time is 0.\nFor the next 0.5 hours, he drives at 30 mph, covering 30 x 0.5 = 15 miles.\nThe remaining time in the 4-hour total is 4 - 0.5 - 2 = 1.5 hours.\nDuring those 1.5 hours, he drives at 80 mph, covering 80 x 1.5 = 120 miles.\nThe total distance from home is 180 + 15 + 120 = 315 miles.",
+    "prediction_sha256": "550c9b11fed01a216dbcb9e6b42fd6ce489f094cf3b1cda23a5c9c8efbd97b98",
+    "request_messages_sha256": "51d8ad45c36bd82680ebb601cdb89068db3b61ff724270eb06f0797a206b0218",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 8,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "45",
+    "usage": {
+      "completion_tokens": 179,
+      "prompt_tokens": 1244,
+      "total_tokens": 1423
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": true,
+    "flexible_value": "460",
+    "prediction": "For the first 40 hours, Eliza earns $10 per hour, so 40 * $10 = $<<40*10=400>>400 for that period.\nFor the overtime hours (5 hours), she gets 1.2 times her regular rate, which is 1.2 * $10 = $<<1.2*10=12>>12 per hour.\nThe total overtime pay for 5 hours is 5 * $12 = $<<5*12=60>>60.\nHer total earnings for the week are $400 + $60 = $<<400+60=460>>460.",
+    "prediction_sha256": "cc38078e93ff0082327a3f3a8c3075f9d8c03b8e04f649f3cb77e23caaa78442",
+    "request_messages_sha256": "0576efc62baaf4f403e953d174b856db02b651f1b4c313d3a6ccbebe80f4a3ee",
+    "run_hash": "84d71ff19f75ceb4c1a362f2e6d9a2c70a1829fe48341a9dca205edb5acc80ec",
+    "sample_index": 9,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "460",
+    "usage": {
+      "completion_tokens": 158,
+      "prompt_tokens": 1099,
+      "total_tokens": 1257
+    }
+  }
+]

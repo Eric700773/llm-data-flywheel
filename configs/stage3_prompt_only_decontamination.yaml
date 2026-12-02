@@ -1,0 +1,23 @@
+model_name: BAAI/bge-small-en-v1.5
+model_cache_key: bge-small-en-v1.5-onnx-Q
+model_revision: aa8f8b060edb00e03bfdd08813a2949946c8ba55
+top_k: 5
+batch_size: 128
+onnx_threads: 1
+cosine_candidate_threshold: 0.70
+local_reviewer:
+  cosine_threshold: 0.72
+  token_jaccard_threshold: 0.10
+  require_numeric_signature_match: true
+  require_operation_signature_match: true
+ngram:
+  threshold: 0.10
+  library_alert_rate: 0.02
+reviewer:
+  backend: local_calibrated_verifier
+  deepseek:
+    enabled: false
+    model: deepseek-chat
+    base_url: https://api.deepseek.com
+    require_api: false
+    cache_path: ./custom_pipeline/cache/l2/review_cache.sqlite

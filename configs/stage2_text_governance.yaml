@@ -1,0 +1,49 @@
+project_name: stage2-text-governance
+executor_type: default
+
+dataset_path: ./custom_pipeline/data/stage2_corpus.jsonl
+benchmark_path: ./custom_pipeline/data/stage2_benchmark.jsonl
+export_path: ./custom_pipeline/evidence/stage2/stage2_output.jsonl
+
+np: 1
+batch_size: 1000
+use_cache: false
+keep_stats_in_res_ds: false
+
+stages:
+  level_1_basic_cleaning:
+    - whitespace_normalization_mapper: {}
+    - punctuation_normalization_mapper: {}
+    - text_length_filter:
+        min_len: 120
+        max_len: 2000
+    - alphanumeric_filter:
+        tokenization: false
+        min_ratio: 0.45
+        max_ratio: 1.0
+    - character_repetition_filter:
+        rep_len: 10
+        min_ratio: 0.0
+        max_ratio: 0.55
+
+  level_2_deduplication:
+    - document_deduplicator:
+        lowercase: false
+        ignore_non_character: false
+    - document_minhash_deduplicator:
+        tokenization: space
+        window_size: 5
+        lowercase: true
+        num_permutations: 64
+        jaccard_threshold: 0.65
+        num_bands: 8
+        num_rows_per_band: 8
+
+  level_3_ngram_decontamination:
+    - benchmark_contamination_filter:
+        benchmark_text_key: text
+        ngram_size: 5
+        tokenization: word
+        lowercase: true
+        normalize_whitespace: true
+        threshold: 0.10

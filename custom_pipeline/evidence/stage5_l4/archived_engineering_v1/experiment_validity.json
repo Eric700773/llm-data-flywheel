@@ -1,0 +1,279 @@
+{
+  "checks": {
+    "all_exports_match_training_manifest": true,
+    "common_static_exact_prompt_holdout_count": 0,
+    "full_sequence_token_budgets_equal": true,
+    "supervised_token_budgets_equal": false
+  },
+  "groups": {
+    "A": {
+      "empty_responses": 10,
+      "matches_frozen_training_export": true,
+      "records": 1776,
+      "sha256": "b5da7f0cce2f2dc9aed3eb7e1ebe68f48113b49bace0d4cf6a5cd4061dce1fbc",
+      "static_prompt_exposures": [
+        {
+          "benchmark_index": 0,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 1,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 2,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 3,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 4,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 5,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 6,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 7,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 8,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 9,
+          "category": "math_reasoning",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 10,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 11,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 12,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 13,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 14,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 15,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 16,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 17,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 18,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 19,
+          "category": "json_instruction",
+          "nonempty_answer_occurrences": 1,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 20,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 21,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 22,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 23,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 24,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 25,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 26,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 27,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 28,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        },
+        {
+          "benchmark_index": 29,
+          "category": "code_sandbox",
+          "nonempty_answer_occurrences": 0,
+          "prompt_exposed": true,
+          "training_occurrences": 1
+        }
+      ],
+      "token_budget": {
+        "assistant_prefix_mismatch_indices": [],
+        "full_sequence_tokens": 944596,
+        "matches_manifest_full_token_count": true,
+        "max_sequence_length": 569,
+        "supervised_tokens_including_end_markers": 36226
+      },
+      "unique_prompt_count": 1704
+    },
+    "B": {
+      "empty_responses": 0,
+      "matches_frozen_training_export": true,
+      "records": 1776,
+      "sha256": "16cd7b9def3ed6361df34af037a7ff3b7bdea19fdbe0d54d548dd2c111c6aa80",
+      "static_prompt_exposures": [],
+      "token_budget": {
+        "assistant_prefix_mismatch_indices": [],
+        "full_sequence_tokens": 944596,
+        "matches_manifest_full_token_count": true,
+        "max_sequence_length": 555,
+        "supervised_tokens_including_end_markers": 33861
+      },
+      "unique_prompt_count": 1776
+    },
+    "C": {
+      "empty_responses": 0,
+      "matches_frozen_training_export": true,
+      "records": 1776,
+      "sha256": "062aef52f6fe54ffd75ff304c8618c0562b4ef79f01a37ae954114e2a125a0e0",
+      "static_prompt_exposures": [],
+      "token_budget": {
+        "assistant_prefix_mismatch_indices": [],
+        "full_sequence_tokens": 944596,
+        "matches_manifest_full_token_count": true,
+        "max_sequence_length": 561,
+        "supervised_tokens_including_end_markers": 34602
+      },
+      "unique_prompt_count": 1776
+    }
+  },
+  "limitations": [
+    "A deliberately includes all static benchmark prompts; none is a clean common holdout.",
+    "Entity/distractor variants of those prompts are not independently unseen tasks.",
+    "Ten A benchmark code entries have empty responses: prompt exposure, not valid solution leakage.",
+    "B has no recorded L2 8-gram run on its exported pool; C has no recorded full L2/DeepSeek pass.",
+    "A/B/C are not branches reprocessed from one frozen contaminated raw pool.",
+    "A deterministic token-matching swap search means A is not an unconstrained random subset.",
+    "Equal full sequence token counts do not necessarily imply equal supervised response token budgets.",
+    "The synthetic hash-token SFT fixture does not support a general real-data quality benefit claim."
+  ],
+  "schema_version": 1,
+  "scope": "post-training audit; original datasets and training reports are unchanged",
+  "static_benchmark_sha256": "7840a2d6fac44a8650cae12cd9800aecd16cc040b0db6d61084d3460cd85274e"
+}

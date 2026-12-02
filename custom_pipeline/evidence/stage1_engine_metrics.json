@@ -1,0 +1,27 @@
+{
+  "elapsed_seconds": 1.020484,
+  "engine": "data_juicer_text_only_ops",
+  "excluded_backends": [
+    "ray",
+    "spark"
+  ],
+  "input_records": 100,
+  "operators": [
+    {
+      "elapsed_seconds": 0.504207,
+      "input_records": 100,
+      "operator": "text_length_filter",
+      "output_records": 95
+    },
+    {
+      "elapsed_seconds": 0.300575,
+      "input_records": 95,
+      "operator": "document_deduplicator",
+      "output_records": 90
+    }
+  ],
+  "output_records": 90,
+  "recipe": "configs/stage1_smoke.yaml",
+  "status": "completed",
+  "upstream_version": "1.6.3"
+}

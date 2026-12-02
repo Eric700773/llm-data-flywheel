@@ -1,0 +1,112 @@
+{
+  "checks": {
+    "L4_REPORT.md_dual_run_sha256_identical": true,
+    "comparison.json_dual_run_sha256_identical": true
+  },
+  "file_sha256": {
+    "comparison/run-01/L4_REPORT.md": {
+      "export_sha256": "5dd3f73bb00a8141a8b93821f1c6fb6c381ad8178e579f9ada3b89a7b5590efa",
+      "redacted": false,
+      "source_sha256": "5dd3f73bb00a8141a8b93821f1c6fb6c381ad8178e579f9ada3b89a7b5590efa"
+    },
+    "comparison/run-01/comparison.json": {
+      "export_sha256": "183b9e55dab919e008a69cd8e46ac7fe6d4194413148ede715fbe66d05473328",
+      "redacted": false,
+      "source_sha256": "183b9e55dab919e008a69cd8e46ac7fe6d4194413148ede715fbe66d05473328"
+    },
+    "comparison/run-02/L4_REPORT.md": {
+      "export_sha256": "5dd3f73bb00a8141a8b93821f1c6fb6c381ad8178e579f9ada3b89a7b5590efa",
+      "redacted": false,
+      "source_sha256": "5dd3f73bb00a8141a8b93821f1c6fb6c381ad8178e579f9ada3b89a7b5590efa"
+    },
+    "comparison/run-02/comparison.json": {
+      "export_sha256": "183b9e55dab919e008a69cd8e46ac7fe6d4194413148ede715fbe66d05473328",
+      "redacted": false,
+      "source_sha256": "183b9e55dab919e008a69cd8e46ac7fe6d4194413148ede715fbe66d05473328"
+    },
+    "experiment_validity.json": {
+      "export_sha256": "592004fbc2df9de9ca74f6794ce10fcef796b69c7862a1be9c1864a9cf35cd21",
+      "redacted": false,
+      "source_sha256": "592004fbc2df9de9ca74f6794ce10fcef796b69c7862a1be9c1864a9cf35cd21"
+    },
+    "group_A/dynamic_items.json": {
+      "export_sha256": "820575c79ca8a30b6e0114da4e516b9cbcb8dd91ea191ad5b171f937c34d56ad",
+      "redacted": false,
+      "source_sha256": "820575c79ca8a30b6e0114da4e516b9cbcb8dd91ea191ad5b171f937c34d56ad"
+    },
+    "group_A/gsm8k_gate_items.json": {
+      "export_sha256": "f3cbfc060d8f317cf45262d371bb29ad2fc8754cd2ec1c45724ffd8317e2b29a",
+      "redacted": false,
+      "source_sha256": "f3cbfc060d8f317cf45262d371bb29ad2fc8754cd2ec1c45724ffd8317e2b29a"
+    },
+    "group_A/run_manifest.json": {
+      "export_sha256": "1301491137df93897211413f4acfb03a9c3cd5ab797105aefa9dcf54481b9c67",
+      "redacted": false,
+      "source_sha256": "1301491137df93897211413f4acfb03a9c3cd5ab797105aefa9dcf54481b9c67"
+    },
+    "group_A/static_items.json": {
+      "export_sha256": "450dae0f8355be009c73175766b592780b0b0946dc714dd10019e01174b89148",
+      "redacted": false,
+      "source_sha256": "450dae0f8355be009c73175766b592780b0b0946dc714dd10019e01174b89148"
+    },
+    "group_A/summary.json": {
+      "export_sha256": "6de969b1f7cd7f3148bbec71822cacabfca7b990fe5778f5eeaa591f68cde14a",
+      "redacted": false,
+      "source_sha256": "6de969b1f7cd7f3148bbec71822cacabfca7b990fe5778f5eeaa591f68cde14a"
+    },
+    "group_B/dynamic_items.json": {
+      "export_sha256": "f200d63967d901adf9dcd18b753a19a78b3816be4d5fc5d6e46314ac8ef8e885",
+      "redacted": false,
+      "source_sha256": "f200d63967d901adf9dcd18b753a19a78b3816be4d5fc5d6e46314ac8ef8e885"
+    },
+    "group_B/gsm8k_gate_items.json": {
+      "export_sha256": "8a7e27e0976dbdb74faf449498567d469441bc16639a0115b474cb8329f0ac9d",
+      "redacted": false,
+      "source_sha256": "8a7e27e0976dbdb74faf449498567d469441bc16639a0115b474cb8329f0ac9d"
+    },
+    "group_B/run_manifest.json": {
+      "export_sha256": "4c09cff915524c1423285e0f3c73eaa07127b89dda546255a66e927bef26f570",
+      "redacted": false,
+      "source_sha256": "4c09cff915524c1423285e0f3c73eaa07127b89dda546255a66e927bef26f570"
+    },
+    "group_B/static_items.json": {
+      "export_sha256": "119bcc8803c4058a08e65329b07c83f96b70f5811560d2d78553fc4edeceaf89",
+      "redacted": false,
+      "source_sha256": "119bcc8803c4058a08e65329b07c83f96b70f5811560d2d78553fc4edeceaf89"
+    },
+    "group_B/summary.json": {
+      "export_sha256": "336d87103c2472931004bbb7d930468c080ffd704bf30dcc11dd223f8c4a908d",
+      "redacted": false,
+      "source_sha256": "336d87103c2472931004bbb7d930468c080ffd704bf30dcc11dd223f8c4a908d"
+    },
+    "group_C/dynamic_items.json": {
+      "export_sha256": "f0262d9317ec406d58e573d2dd15b601f09b8c262f6b780597131e69b768a782",
+      "redacted": false,
+      "source_sha256": "f0262d9317ec406d58e573d2dd15b601f09b8c262f6b780597131e69b768a782"
+    },
+    "group_C/gsm8k_gate_items.json": {
+      "export_sha256": "3e69ce2315eb2951a64bf30391b6c916a90f85d79cbdac3a731f060dd167bff4",
+      "redacted": false,
+      "source_sha256": "3e69ce2315eb2951a64bf30391b6c916a90f85d79cbdac3a731f060dd167bff4"
+    },
+    "group_C/run_manifest.json": {
+      "export_sha256": "09d07da22766ca7984e45c0d078b15cd4f88481e4ec827c06d10ada440f3a9e1",
+      "redacted": false,
+      "source_sha256": "09d07da22766ca7984e45c0d078b15cd4f88481e4ec827c06d10ada440f3a9e1"
+    },
+    "group_C/static_items.json": {
+      "export_sha256": "2f5e3ba099d33b340a4026a4e2325f6bbe5a056d9b4189368307949ca321598f",
+      "redacted": false,
+      "source_sha256": "2f5e3ba099d33b340a4026a4e2325f6bbe5a056d9b4189368307949ca321598f"
+    },
+    "group_C/summary.json": {
+      "export_sha256": "2ecfb85c0678bfe9799f643ebee34c445f7d5a5c880b12631d55955554e4a162",
+      "redacted": false,
+      "source_sha256": "2ecfb85c0678bfe9799f643ebee34c445f7d5a5c880b12631d55955554e4a162"
+    }
+  },
+  "reason": "Preserved engineering comparison; no common clean static holdout, unequal supervised token budgets, no full L2 treatment, no independent unseen set or full GSM8K rerun.",
+  "scope": "30 exposed static probes, 30 entity/distractor variants and 10 GSM8K gate items per adapter",
+  "status": "export_verified",
+  "strict_blueprint_scientific_acceptance": false
+}

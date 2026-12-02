@@ -1,0 +1,14 @@
+data/
+cache/
+*.sqlite
+*.db
+*.safetensors
+*.onnx
+*.bin
+*.tmp
+.env*
+evidence/**/*.jsonl
+evidence/**/outputs/
+evidence/stage5_l4/datasets/
+evidence/stage5_l4/recovery_v2/
+evidence/stage5_l4/evaluation/

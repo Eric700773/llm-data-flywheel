@@ -1,0 +1,5 @@
+# Stage 2 uses the Stage 1 runtime plus the locked upstream MinHash and
+# contamination operators. The selected MinHash parameters avoid optional
+# SciPy auto-tuning; upstream implements hashing directly without datasketch.
+
+-r requirements-stage1.lock

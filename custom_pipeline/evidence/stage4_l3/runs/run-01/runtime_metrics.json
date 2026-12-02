@@ -1,0 +1,13 @@
+{
+  "embedding_cache": {
+    "hits": 8000,
+    "misses": 0
+  },
+  "embedding_seconds": 0.337168,
+  "ifd_cache": {
+    "hits": 8000,
+    "misses": 0
+  },
+  "ifd_seconds": 0.562763,
+  "selection_seconds": 16.367696
+}

@@ -1,0 +1,91 @@
+{
+  "config": "configs/stage2_tri_state_governance.yaml",
+  "run_label": "run-02",
+  "states": {
+    "dpo": {
+      "after_exact_prompt_dedup": 8400,
+      "after_minhash_prompt_dedup": 8000,
+      "after_schema_filter": 8800,
+      "elapsed_seconds": 37.573192,
+      "input": 10000,
+      "output": {
+        "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-02/outputs/dpo.jsonl",
+        "records": 8000,
+        "sha256": "f2a5de9630d97efd63d57b00c1798b32f65840334d87220455c3da803e77b73c"
+      },
+      "pii_audit": {
+        "email_placeholder_occurrences": 200,
+        "raw_synthetic_email_occurrences": 0
+      },
+      "prediction_manifest": {
+        "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-02/predictions/dpo.jsonl",
+        "sha256": "c4d11a6d3408480ecdb884fc0ccc976911adb17ef7ec8b96eeae5670a2219c50"
+      },
+      "reason_counts": {
+        "chosen_equals_rejected": 300,
+        "keep": 8800,
+        "length_ratio_exceeded": 300,
+        "response_empty": 300,
+        "score_margin_too_low": 300
+      }
+    },
+    "rlvr": {
+      "after_exact_prompt_dedup": 8400,
+      "after_minhash_prompt_dedup": 8000,
+      "after_schema_filter": 8800,
+      "elapsed_seconds": 40.123438,
+      "input": 10000,
+      "output": {
+        "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-02/outputs/rlvr.jsonl",
+        "records": 8000,
+        "sha256": "deecad51704feaae7b6e360760f2de60423c0949fd3d78d0878f44017253cd50"
+      },
+      "pii_audit": {
+        "email_placeholder_occurrences": 200,
+        "raw_synthetic_email_occurrences": 0
+      },
+      "prediction_manifest": {
+        "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-02/predictions/rlvr.jsonl",
+        "sha256": "ea2c1718ffcbb33363fa864b76754b8dfd6dfa547d62a899d314709b1434d57a"
+      },
+      "reason_counts": {
+        "code_ast_invalid": 300,
+        "keep": 8800,
+        "math_truth_not_extractable": 300,
+        "pass_rate_out_of_band": 300,
+        "task_type_unsupported": 300
+      }
+    },
+    "sft": {
+      "after_exact_prompt_dedup": 8400,
+      "after_minhash_prompt_dedup": 8000,
+      "after_schema_filter": 8800,
+      "elapsed_seconds": 39.299332,
+      "input": 10000,
+      "output": {
+        "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-02/outputs/sft.jsonl",
+        "records": 8000,
+        "sha256": "b1ed7e0ba1101c8a9b291b3d1fed3c7ad69a8f56c39cf1c74824788578a36285"
+      },
+      "pii_audit": {
+        "email_placeholder_occurrences": 200,
+        "raw_synthetic_email_occurrences": 0
+      },
+      "prediction_manifest": {
+        "path": "custom_pipeline/evidence/stage2_tri_state/runs/run-02/predictions/sft.jsonl",
+        "sha256": "7a2e68ea16dbbdc84b389407c926171955f611221a561ae810fe01c8196c064b"
+      },
+      "reason_counts": {
+        "assistant_reply_empty": 300,
+        "keep": 8800,
+        "messages_missing_or_short": 300,
+        "python_ast_invalid": 300,
+        "role_alternation_invalid": 300
+      }
+    }
+  },
+  "status": "completed",
+  "total_input": 30000,
+  "total_output": 24000,
+  "upstream_version": "1.6.3"
+}

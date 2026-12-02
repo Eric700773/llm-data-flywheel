@@ -1,0 +1,28 @@
+{
+  "benchmark_records": 100,
+  "deepseek_api_called": false,
+  "deepseek_local_fallback_count": 0,
+  "deepseek_review_count": 0,
+  "elapsed_review_seconds": 0.11546,
+  "embedding_cache": {
+    "hits": 600,
+    "misses": 0
+  },
+  "input_records": 500,
+  "library_alert": {
+    "rate": 0.32,
+    "threshold": 0.02,
+    "triggered": true
+  },
+  "model_files": {
+    "config.json_sha256": "ed75703b2a0b8f7484cd8cf06808965a9bccd3799905f8b56d4fcf3f4b5315e0",
+    "model_optimized.onnx_sha256": "51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431",
+    "tokenizer.json_sha256": "ffb28886478b9b17a8c06f4fe6741b970d5dd3de13330ccc3b9f686df8a0545a"
+  },
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "model_revision": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+  "normalizer_version": "prompt-code-v1",
+  "prediction_path": "custom_pipeline/evidence/stage3_l2/runs/run-02/predictions.jsonl",
+  "run_label": "run-02",
+  "status": "completed"
+}

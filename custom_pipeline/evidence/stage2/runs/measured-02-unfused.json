@@ -1,0 +1,181 @@
+{
+  "engine": "data_juicer_text_only_ops",
+  "excluded_backends": [
+    "ray",
+    "spark",
+    "torch"
+  ],
+  "execution": {
+    "configured_np": 1,
+    "datasets_num_proc": null,
+    "single_main_process": true
+  },
+  "funnel": [
+    {
+      "categories": {
+        "clean_unique": 25000,
+        "contamination_exact": 500,
+        "contamination_lexical_rewrite": 500,
+        "contamination_semantic_rewrite": 500,
+        "exact_duplicate": 1000,
+        "format_variant_duplicate": 500,
+        "near_duplicate": 1000,
+        "noise_repetition": 500,
+        "noise_short": 500
+      },
+      "checkpoint": "input",
+      "records": 30000
+    },
+    {
+      "categories": {
+        "clean_unique": 25000,
+        "contamination_exact": 500,
+        "contamination_lexical_rewrite": 500,
+        "contamination_semantic_rewrite": 500,
+        "exact_duplicate": 1000,
+        "format_variant_duplicate": 500,
+        "near_duplicate": 1000
+      },
+      "checkpoint": "after_level_1_basic_cleaning",
+      "records": 29000
+    },
+    {
+      "categories": {
+        "clean_unique": 25000,
+        "contamination_exact": 500,
+        "contamination_lexical_rewrite": 500,
+        "contamination_semantic_rewrite": 500,
+        "near_duplicate": 1000
+      },
+      "checkpoint": "after_exact_deduplication",
+      "records": 27500
+    },
+    {
+      "categories": {
+        "clean_unique": 25000,
+        "contamination_exact": 500,
+        "contamination_lexical_rewrite": 500,
+        "contamination_semantic_rewrite": 500
+      },
+      "checkpoint": "after_minhash_deduplication",
+      "records": 26500
+    },
+    {
+      "categories": {
+        "clean_unique": 25000,
+        "contamination_semantic_rewrite": 500
+      },
+      "checkpoint": "after_level_3_ngram_decontamination",
+      "records": 25500
+    }
+  ],
+  "fusion": {
+    "dataset_level_suffix_fused": false,
+    "fused_operator_count": 0,
+    "fused_scope": null,
+    "requested": false,
+    "used_upstream_fused_sequential_batch_op": false
+  },
+  "input": {
+    "path": "custom_pipeline/data/stage2_corpus.jsonl",
+    "records": 30000,
+    "sha256": "19b5b5ac9a377a38b5f33829a4414c468161eb27328965c24cda5f7d235104c5"
+  },
+  "memory": {
+    "baseline_rss_mb": 178.969,
+    "peak_rss_delta_mb": 486.293,
+    "peak_rss_mb": 665.262,
+    "rss_sample_count": 2696,
+    "rss_sample_interval_seconds": 0.02
+  },
+  "mode": "unfused",
+  "operators": [
+    {
+      "elapsed_seconds": 0.713713,
+      "input_records": 30000,
+      "operator": "whitespace_normalization_mapper",
+      "output_records": 30000,
+      "removed_records": 0,
+      "stage": "level_1_basic_cleaning",
+      "throughput_input_records_per_second": 42033.704
+    },
+    {
+      "elapsed_seconds": 0.659603,
+      "input_records": 30000,
+      "operator": "punctuation_normalization_mapper",
+      "output_records": 30000,
+      "removed_records": 0,
+      "stage": "level_1_basic_cleaning",
+      "throughput_input_records_per_second": 45481.924
+    },
+    {
+      "elapsed_seconds": 1.016582,
+      "input_records": 30000,
+      "operator": "text_length_filter",
+      "output_records": 29500,
+      "removed_records": 500,
+      "stage": "level_1_basic_cleaning",
+      "throughput_input_records_per_second": 29510.653
+    },
+    {
+      "elapsed_seconds": 1.07959,
+      "input_records": 29500,
+      "operator": "alphanumeric_filter",
+      "output_records": 29500,
+      "removed_records": 0,
+      "stage": "level_1_basic_cleaning",
+      "throughput_input_records_per_second": 27325.182
+    },
+    {
+      "elapsed_seconds": 2.725127,
+      "input_records": 29500,
+      "operator": "character_repetition_filter",
+      "output_records": 29000,
+      "removed_records": 500,
+      "stage": "level_1_basic_cleaning",
+      "throughput_input_records_per_second": 10825.183
+    },
+    {
+      "elapsed_seconds": 17.064006,
+      "input_records": 29000,
+      "operator": "document_deduplicator",
+      "output_records": 27500,
+      "removed_records": 1500,
+      "stage": "level_2_deduplication",
+      "throughput_input_records_per_second": 1699.484
+    },
+    {
+      "elapsed_seconds": 23.090077,
+      "input_records": 27500,
+      "operator": "document_minhash_deduplicator",
+      "output_records": 26500,
+      "removed_records": 1000,
+      "stage": "level_2_deduplication",
+      "throughput_input_records_per_second": 1190.988
+    },
+    {
+      "elapsed_seconds": 22.218526,
+      "input_records": 26500,
+      "operator": "benchmark_contamination_filter",
+      "output_records": 25500,
+      "removed_records": 1000,
+      "stage": "level_3_ngram_decontamination",
+      "throughput_input_records_per_second": 1192.698
+    }
+  ],
+  "output": {
+    "path": "custom_pipeline/evidence/stage2/stage2_output.jsonl",
+    "records": 25500,
+    "sha256": "f8ed9aa47e9411ae23fdcf3316007838fd411c2599d2eba68de133190ea88a03"
+  },
+  "recipe": "configs/stage2_text_governance.yaml",
+  "run_label": "measured-02-unfused",
+  "status": "completed",
+  "timing": {
+    "end_to_end_input_records_per_second": 377.228,
+    "end_to_end_seconds": 79.527424,
+    "level_1_input_records_per_second": 4842.422,
+    "level_1_seconds": 6.195247
+  },
+  "upstream_version": "1.6.3"
+}

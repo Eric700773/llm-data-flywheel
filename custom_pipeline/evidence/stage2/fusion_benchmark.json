@@ -1,0 +1,54 @@
+{
+  "comparison": {
+    "end_to_end_speedup_unfused_over_fused": 1.269911,
+    "fused_minus_unfused_peak_rss_delta_mb": 14.367,
+    "fused_minus_unfused_peak_rss_mb": 14.375,
+    "level_1_speedup_unfused_over_fused": 1.493167
+  },
+  "determinism": {
+    "identical_across_measured_runs": true,
+    "output_hashes": [
+      "f8ed9aa47e9411ae23fdcf3316007838fd411c2599d2eba68de133190ea88a03"
+    ],
+    "output_record_counts": [
+      25500
+    ]
+  },
+  "execution_order": [
+    "measured-01-unfused",
+    "measured-01-fused",
+    "measured-02-fused",
+    "measured-02-unfused",
+    "measured-03-unfused",
+    "measured-03-fused"
+  ],
+  "measured_run_labels": [
+    "measured-01-unfused",
+    "measured-01-fused",
+    "measured-02-fused",
+    "measured-02-unfused",
+    "measured-03-unfused",
+    "measured-03-fused"
+  ],
+  "median_by_mode": {
+    "fused": {
+      "end_to_end_input_records_per_second": 484.604,
+      "end_to_end_seconds": 61.906204,
+      "level_1_input_records_per_second": 7160.721,
+      "level_1_seconds": 4.189522,
+      "peak_rss_delta_mb": 500.742,
+      "peak_rss_mb": 679.754
+    },
+    "unfused": {
+      "end_to_end_input_records_per_second": 381.605,
+      "end_to_end_seconds": 78.615369,
+      "level_1_input_records_per_second": 4795.659,
+      "level_1_seconds": 6.255658,
+      "peak_rss_delta_mb": 486.375,
+      "peak_rss_mb": 665.379
+    }
+  },
+  "repeats_per_mode": 3,
+  "status": "passed",
+  "warmup_per_mode": 1
+}

@@ -1,0 +1,139 @@
+{
+  "checks": {
+    "dpo_confusion_perfect": true,
+    "dpo_funnel_exact": true,
+    "dpo_length_ratio_max_le_1_5": true,
+    "dpo_margin_min_ge_0_2": true,
+    "dpo_outputs_deterministic": true,
+    "dpo_pii_redaction_exact": true,
+    "dpo_predictions_deterministic": true,
+    "rlvr_confusion_perfect": true,
+    "rlvr_funnel_exact": true,
+    "rlvr_outputs_deterministic": true,
+    "rlvr_pass_rates_in_band": true,
+    "rlvr_pii_redaction_exact": true,
+    "rlvr_predictions_deterministic": true,
+    "sft_confusion_perfect": true,
+    "sft_funnel_exact": true,
+    "sft_outputs_deterministic": true,
+    "sft_pii_redaction_exact": true,
+    "sft_predictions_deterministic": true,
+    "sft_python_ast_valid_rate_is_100_percent": true,
+    "total_output_is_24000": true,
+    "training_outputs_have_no_audit_labels": true,
+    "truth_is_sidecar_only": true,
+    "two_runs_completed": true
+  },
+  "profiles": {
+    "dpo_length_ratio_max": 1.073394495412844,
+    "dpo_output_records": 8000,
+    "dpo_score_margin_min": 0.6,
+    "rlvr_output_records": 8000,
+    "sft_output_records": 8000
+  },
+  "states": {
+    "dpo": {
+      "confusion_matrices": {
+        "run-01": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "hard_negative_fpr": 0.0,
+          "invalid_recall": 1.0,
+          "tn": 8800,
+          "tp": 1200,
+          "valid_precision": 1.0
+        },
+        "run-02": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "hard_negative_fpr": 0.0,
+          "invalid_recall": 1.0,
+          "tn": 8800,
+          "tp": 1200,
+          "valid_precision": 1.0
+        }
+      },
+      "funnel_ok": true,
+      "output_hashes": [
+        "f2a5de9630d97efd63d57b00c1798b32f65840334d87220455c3da803e77b73c",
+        "f2a5de9630d97efd63d57b00c1798b32f65840334d87220455c3da803e77b73c"
+      ],
+      "pii_redaction_ok": true,
+      "prediction_hashes": [
+        "c4d11a6d3408480ecdb884fc0ccc976911adb17ef7ec8b96eeae5670a2219c50",
+        "c4d11a6d3408480ecdb884fc0ccc976911adb17ef7ec8b96eeae5670a2219c50"
+      ]
+    },
+    "rlvr": {
+      "confusion_matrices": {
+        "run-01": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "hard_negative_fpr": 0.0,
+          "invalid_recall": 1.0,
+          "tn": 8800,
+          "tp": 1200,
+          "valid_precision": 1.0
+        },
+        "run-02": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "hard_negative_fpr": 0.0,
+          "invalid_recall": 1.0,
+          "tn": 8800,
+          "tp": 1200,
+          "valid_precision": 1.0
+        }
+      },
+      "funnel_ok": true,
+      "output_hashes": [
+        "deecad51704feaae7b6e360760f2de60423c0949fd3d78d0878f44017253cd50",
+        "deecad51704feaae7b6e360760f2de60423c0949fd3d78d0878f44017253cd50"
+      ],
+      "pii_redaction_ok": true,
+      "prediction_hashes": [
+        "ea2c1718ffcbb33363fa864b76754b8dfd6dfa547d62a899d314709b1434d57a",
+        "ea2c1718ffcbb33363fa864b76754b8dfd6dfa547d62a899d314709b1434d57a"
+      ]
+    },
+    "sft": {
+      "confusion_matrices": {
+        "run-01": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "hard_negative_fpr": 0.0,
+          "invalid_recall": 1.0,
+          "tn": 8800,
+          "tp": 1200,
+          "valid_precision": 1.0
+        },
+        "run-02": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "hard_negative_fpr": 0.0,
+          "invalid_recall": 1.0,
+          "tn": 8800,
+          "tp": 1200,
+          "valid_precision": 1.0
+        }
+      },
+      "funnel_ok": true,
+      "output_hashes": [
+        "b1ed7e0ba1101c8a9b291b3d1fed3c7ad69a8f56c39cf1c74824788578a36285",
+        "b1ed7e0ba1101c8a9b291b3d1fed3c7ad69a8f56c39cf1c74824788578a36285"
+      ],
+      "pii_redaction_ok": true,
+      "prediction_hashes": [
+        "7a2e68ea16dbbdc84b389407c926171955f611221a561ae810fe01c8196c064b",
+        "7a2e68ea16dbbdc84b389407c926171955f611221a561ae810fe01c8196c064b"
+      ]
+    }
+  },
+  "status": "passed"
+}

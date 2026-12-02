@@ -1,0 +1,602 @@
+[
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "120",
+    "prediction_sha256": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477",
+    "prompt_sha256": "0845d98e9c0e4ac67fd57813ccda3cb46e5ee6ec2ff7b5ff1b1356254add3c29",
+    "reason": "Expected 216.0, got 120.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 0,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 75,
+      "total_tokens": 79
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算两人相遇所需的时间，我们可以利用相遇问题的基本公式：时间 = 总路程 ÷ 速度和。\n\n首先，确定总路程。根据题目，两地相距 42 千米。\n其次，计算两人的速度和。林宇的速度为 4.5 千米/小时，苏晴的速度为 6 千米/小时，因此他们的共同速度为 $4.5 + 6 = 10.5$ 千米/小时。\n最后，将总路程除以速度和：\n$$42 \\div 10.5 = 4$$\n\n因此，两人相遇需要 4 小时。",
+    "prediction_sha256": "a6ee479e8387dfea55f9d93ee20e3ce5ce968b1b0a778c7855aa5edd07e6a270",
+    "prompt_sha256": "b2292820c206b51fb5a55152b999a897c4158fdbc940c8ae1efbf8e39324f35f",
+    "reason": "Matched numeric 4.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 1,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 133,
+      "prompt_tokens": 76,
+      "total_tokens": 209
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "设长方形的宽为 $x$ 米。\n根据题意，长比宽多 20 米，因此长为 $x + 20$ 米。\n\n已知长方形的周长是 280 米，根据周长公式 $2 \\times (长 + 宽) = 周长$，可以列出方程：\n$$2 \\times [(x + 20) + x] = 280$$\n\n首先简化括号内的表达式：\n$$(x + 20) + x = 2x + 20$$\n\n将方程两边除以 2：\n$$x + 20 = 140$$\n\n解出 $x$：\n$$x = 140 - 20$$\n$$x = 120$$\n\n所以，宽为 120 米。\n长比宽多 20 米，即 $120 + 20 = 140$ 米。\n\n现在计算面积：\n$$面积 = 长 \\times 宽 = 140 \\times 120$$\n$$140 \\times 120 = 16800$$\n\n因此，这个操场的面积是 16800 平方米。",
+    "prediction_sha256": "e8cb82c89eb4e2877ea22b9a6ec9976a1bcc226cdf87c9eade7014264888cec6",
+    "prompt_sha256": "20c5f67f7b47ac22ec9ca2a1ade63fc524413f4329e0a76e164518262c76cc86",
+    "reason": "Expected 4800.0, got 16800.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 2,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 275,
+      "prompt_tokens": 59,
+      "total_tokens": 334
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "首先计算商品在涨价后的价格。\n原价为 500 元，涨价 10% 后的新价格为：\n$$500 \\times (1 + 10\\%) = 500 \\times 1.1 = 550 \\text{（元）}$$\n\n接着计算在打八折后的最终售价。\n打八折即按原价的 80% 出售，因此：\n$$550 \\times 0.8 = 440 \\text{（元）}$$\n\n综上所述，该商品的最终售价是 440 元。",
+    "prediction_sha256": "2d4ca2de4e1447cdc9df6063c78c4fd9f264834a37effb0dff3ffee541bc7f59",
+    "prompt_sha256": "0a4bc135824a473403a760e0d59ff7debef38999ca323290301901d7edb5b715",
+    "reason": "Matched numeric 440.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 3,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 55,
+      "total_tokens": 190
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "设连续三个奇数分别为 $a$、$b$ 和 $c$，且 $a < b < c$。\n由于它们是连续的奇数，它们之间的差值均为 2。\n因此，可以表示为：\n$$b = a + 2$$\n$$c = b + 2 = a + 4$$\n\n根据题目条件，这三个数的和为 81：\n$$a + b + c = 81$$\n\n将 $b$ 和 $c$ 用 $a$ 表示代入上式：\n$$a + (a + 2) + (a + 4) = 81$$\n\n合并同类项：\n$$3a + 6 = 81$$\n\n解出 $a$：\n$$3a = 75$$\n$$a = 25$$\n\n现在计算最大的那个奇数 $c$：\n$$c = a + 4 = 25 + 4 = 29$$\n\n验证：\n连续三个奇数 25、27、29 的和为 $25 + 27 + 29 = 81$，符合题意。",
+    "prediction_sha256": "d0fd3d0a5c81f6ec1ad51b67d4a87d82db67e4457aba42e86d862696b58893f7",
+    "prompt_sha256": "2fdb25d71c89d4c69299369e9d669a8167e344363ce9ac0c68bf0502bee3e1f7",
+    "reason": "Expected 29.0, got 81.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 4,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 254,
+      "prompt_tokens": 49,
+      "total_tokens": 303
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "### 1. 计算单队的工作效率\n首先，我们需要分别计算甲队和乙队每天各自完成的路修长度（即工作效率）：\n- 甲队每天修 25 米。\n- 乙队每天修 20 米。\n\n### 2. 计算合作后的总工作效率\n当两队合作时，他们的总工作效率是各自工作效率之和：\n$$25 + 20 = 45 \\text{（米/天）}$$\n这意味着两队每天合起来可以修 45 米。\n\n### 3. 计算总工期\n已知总路程为 360 米，且每天合作修 45 米，因此所需的总天数为：\n$$360 \\div 45 = 8 \\text{（天）}$$\n\n### 最终结论\n两队合作修完这条路需要 8 天。",
+    "prediction_sha256": "3336cdcb90aebf226f55033d4fe63f33df36357818243e370b9516857b4a9a14",
+    "prompt_sha256": "1a397fba5390bd9a6a016ca2e9636bfde31f8d46a575b24d2c5f781f4a096c2f",
+    "reason": "Matched numeric 8.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 5,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 195,
+      "prompt_tokens": 71,
+      "total_tokens": 266
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "length",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "要计算完成所有锯段所需的总时间，我们可以分步进行推理：\n\n1.  **计算每段木料的长度**：\n    总长度为 3.6 米，需要锯成 6 段。\n    每段长度 = $3.6 \\div 6 = 0.6$（米）。\n\n2.  **计算完成所有段所需的总段数**：\n    题目要求“同样长的 6 段”，因此总段数就是 6 段。\n\n3.  **计算每段所需的时间**：\n    每段需要 0.6 米，锯一次（即完成一段）需要 3 分钟。\n    单段时间 = $3 \\times 0.6 = 1.8$（分钟）。\n\n4.  **计算总时间**：\n    总段数为 6 段，每段 1.8 分钟。\n    总时间 = $1.8 \\times 6 = 10.8$（分钟）。\n\n或者采用另一种思路：\n1.  **计算总段数**：\n    总长度 3.6 米，每段 0.6 米，共 6 段。\n    总段数 = $3.6 \\div 0.6 = 6$（段）。\n\n2.  **计算总时间**：\n    6 段，每段 3 分钟。\n    总时间 = $6 \\times 3 = 18$（分钟）。\n\n**注意**：这里存在两种理解路径。\n- 路径 A（按段计算）：先算出每段 0.6 米，再算 6 段各需 3 分钟，合计 10.8 分钟。\n- 路径 B（按段数计算）：先算出 3.6 米长能切出 6 段（即 6 段），每段 3 分钟，合计 18 分钟。\n\n重新审视题目逻辑：“把一根长 3.6 米的木料锯成同样长的 6 段”。\n这意味着最终结果必须是 6 段。\n- 如果按路径 A：$0.6 \\times 6 = 3.6$ 米，符合。\n- 如果",
+    "prediction_sha256": "4790b9c8961ee68cba8c318089ed2ea24bf6ae374623f4797650a9cced09f3ba",
+    "prompt_sha256": "62f18ab42cf4c1451aa81d5913fff36de1f25c446944ff56a7d2394757198730",
+    "reason": "Expected 15.0, got 3.6",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 6,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 65,
+      "total_tokens": 577
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设女生人数为 $x$ 人。\n根据题意，男生人数是女生人数的 1.25 倍，即男生人数为 $1.25x$ 人。\n该班总人数为 45 人，因此满足以下等式：\n$$x + 1.25x = 45$$\n合并同类项：\n$$2.25x = 45$$\n解得：\n$$x = 45 \\div 2.25$$\n$$x = 20$$\n因此，该班有女生 20 人。",
+    "prediction_sha256": "10aff01a071f73f1804e81a45c2cfe3600216aaed045cde28435f8c0dc31287a",
+    "prompt_sha256": "3bd4d760032547a76b2d78749f9380fe0ba8fe7acafb5d5d5b8a3da045ca582d",
+    "reason": "Matched numeric 20.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 7,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 132,
+      "prompt_tokens": 63,
+      "total_tokens": 195
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要计算全程的平均速度，我们需要遵循平均速度的定义公式：\n$$ \\text{平均速度} = \\frac{\\text{总路程}}{\\text{总时间}} $$\n\n首先，计算汽车行驶的总时间。\n汽车行驶了 2 小时和 3 小时，因此总时间为：\n$$ t_{\\text{total}} = 2 + 3 = 5 \\text{ (小时)} $$\n\n接下来，计算汽车行驶的总路程。\n根据公式 $\\text{路程} = \\text{速度} \\times \\text{时间}$：\n- 前 2 小时的路程为 $65 \\times 2 = 130 \\text{ (km)}$。\n- 后 3 小时的路程为 $80 \\times 3 = 240 \\text{ (km)}$。\n- 总路程为 $130 + 240 = 370 \\text{ (km)}$。\n\n最后，计算全程的平均速度。\n将总路程和总时间代入公式：\n$$ v_{\\text{avg}} = \\frac{370}{5} = 74 \\text{ (km/h)} $$\n\n因此，全程平均速度为 74 km/h。",
+    "prediction_sha256": "fc972dfae7bc5e11ab55355d1ae9e62183f23391450548662e88c917f1c4a050",
+    "prompt_sha256": "30d68ea4f8d000f55690fb3e39b99f7967c644ae9cad92b6d8a8cda3b07f6729",
+    "reason": "Matched numeric 74.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 8,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 272,
+      "prompt_tokens": 65,
+      "total_tokens": 337
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "设该数为 $x$。\n\n根据题意，执行以下运算：\n1.  将 $x$ 加上 18：$x + 18$\n2.  将结果乘以 3：$3 \\times (x + 18)$\n\n已知最终结果等于 96，因此建立方程：\n$$3(x + 18) = 96$$\n\n求解该方程：\n1.  两边同时除以 3：\n    $$x + 18 = 32$$\n2.  两边同时减去 18：\n    $$x = 14$$\n\n因此，这个数是多少？",
+    "prediction_sha256": "ee3fcb595ebf6673605b69a9dc1ebba26eab4dd5549df237d67bca5c4e79b162",
+    "prompt_sha256": "4ca177f189abe3ded872bccb1f89e833be708de5d1550aa9e59a2d80272bfc3a",
+    "reason": "Matched numeric 14.0",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 9,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 144,
+      "prompt_tokens": 55,
+      "total_tokens": 199
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "The contact [EMAIL_REDACTED] for the audit trace.",
+    "prediction_sha256": "bbd41ccd96a3c5ce0920d3371b6d00e304e592b938154c441d06f01bb80490f8",
+    "prompt_sha256": "6b43d9852d88dac915604d213364b67008c7830c016c4c8a30f54fedf0f348fb",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 10,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 66,
+      "total_tokens": 81
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "订单号 ORD-9921 实付 128.5 美元。",
+    "prediction_sha256": "5ae121a9b92df73ec5de95e3644a23a49fcf5f75c99037182fd8f243b5e50c8b",
+    "prompt_sha256": "e0143ccf724e525155f3caf617255a2bd4073eeb7e224df73e5f53ad17bdde5a",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 11,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 76,
+      "total_tokens": 97
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "HTTP 状态码 429 代表的永久禁止访问。",
+    "prediction_sha256": "6039855866267c1a59dd02d61b5d5e6b7591c5b2f18d7ce0c136f621f3a4abc4",
+    "prompt_sha256": "821f1925aa82c1a75a96f803718e8cf403e8acdb9d2b5a9de706acd6c85adf08",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 12,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 61,
+      "total_tokens": 76
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "对用户评论“物流太慢了，等了一周才到”进行情绪分析，结果如下：",
+    "prediction_sha256": "6f026e4fd350ee9a55c9f83f338340c519057630cb474f4b40f724874909fe4c",
+    "prompt_sha256": "f3aaa9a9f5ece45a08de4e71b5ab2e7342073f94b3c7bf35545fe82e605631af",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 13,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 66,
+      "total_tokens": 88
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "数据库连接配置的纯 JSON 格式如下：",
+    "prediction_sha256": "fbb165792fa7268f2532c53a98d23f36ac2560a79c0598a0265c1768c4c3e16a",
+    "prompt_sha256": "7c4e3b5e618bb374f6ac5756e3d64ca1a10e055693e75d45c41ca5b3d61427bf",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 14,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 53,
+      "total_tokens": 63
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "对 2026 年 11 月 24 日召开的大模型评测技术峰会，其核心事实符合以下要求。",
+    "prediction_sha256": "c9b4ac6e8a4f6a52fc295a2c91b285fcd06c04a9a01a1cf90ffb24ec74163558",
+    "prompt_sha256": "51eb7c002e9a11374a7d046e49cfbf9e3e005923369140a9d66fb5005a1f2261",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 15,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 33,
+      "prompt_tokens": 68,
+      "total_tokens": 101
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "根据对输入数据的评估，该案件符合远程访问失败的风险模式。",
+    "prediction_sha256": "b4f3c53f737bfefbfa109f609c2262d37f368667807d47e4da589c4d7044f99b",
+    "prompt_sha256": "cb308d5c1a671a02c97152940ba2f07f43a98b8efa702364713c5685af039e8f",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 16,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 58,
+      "total_tokens": 74
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "该 API 报错由以下因素导致：  \n1. 用户提供的令牌无效或已过期。  \n2. 服务器未找到对应的用户账户。",
+    "prediction_sha256": "2c3527fb1b1a3c9db701c49400009121ad0bda6b8ebaf0bf6fb86a92f09b7bd3",
+    "prompt_sha256": "139acfdfe4b0dd303ddf273df9c31e39e7325562ce8793cb8857b6e2a906bb07",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 17,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 33,
+      "prompt_tokens": 63,
+      "total_tokens": 96
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "根据提供的商品规格信息，推导出的结果如下：\n\n商品编号为 778 的 SKU-778 剩余库存 0 件。",
+    "prediction_sha256": "898b813b96fce00f410b240f21662cf7b0be387404ac61dcdfc84774034f8764",
+    "prompt_sha256": "25571799962d673024d7b741d04df1337b8fc2ce039a4254eac0c307652c2817",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 18,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 59,
+      "total_tokens": 94
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "会议结论遵循以下逻辑推导：\n1. **主体识别**：本次对话的参与方为单个人，即“李明”。\n2. **任务分配**：李明被要求在本周五前完成评测报告。\n3. **接触EMAIL**：EMAIL 由EMAIL 导出。",
+    "prediction_sha256": "c73dcedb7883251e328880190b7ed07f42f6793d7742c91a25af7f5cf7375a74",
+    "prompt_sha256": "15d495267e73be41552ecc58464d41115d54cb2e0e8c1fc98b913b0572496881",
+    "reason": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 19,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 62,
+      "prompt_tokens": 55,
+      "total_tokens": 117
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "下面是对给定问题的完整解答，不附带任何背景信息。",
+    "prediction_sha256": "893ccf70e71e9eb03c2456ccfc59e8b94a8e21320947b446629bfef686d22d73",
+    "prompt_sha256": "6c5306a9576528ca96934f62b6fbe4d695709e458296127b7fee44f576b97bd5",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmph92g0gh5.py\", line 1\n    下面是对给定问题的完整解答，不附带任何背景信息。\n                 ^\nSyntaxError: invalid character '，' (U+FF0C)\n",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 20,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 55,
+      "total_tokens": 69
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "要判断一个字符串是否为回文串（忽略非字母数字字符且区分大小写），需遵循以下逻辑：\n\n1. **统一字符格式**：将输入字符串转换为小写，并移除所有非字母数字字符（如空格、标点符号等）。\n2. **双指针法**：使用两个指针，分别从字符串两端向中间移动，比较对应位置的字符是否相等。\n3. **边界处理**：若字符串长度小于 2，直接返回 True（空串或单字符均为回文）。\n4. **异常情况**：若所有字符均被移除后剩余长度仍小于 2，则返回 True。\n\nPython 实现如下：\n\n```python\ndef is_palindrome(s):\n    # 将字符串转换为小写并移除非字母数字字符\n    cleaned = [c for c in s if c.isalnum()]\n    # 若长度小于2，则视为回文\n    if len(cleaned) < 2:\n        return True\n    # 使用双指针比较对称位置字符\n    left, right = 0, len(cleaned) - 1\n    while left < right:\n        if cleaned[left] != cleaned[right]:\n            return False\n        left += 1\n        right -= 1\n    return True\n```\n\n调用 `is_palindrome(\"A man, a plan, a canal, Panama\")` 将返回 `True`。",
+    "prediction_sha256": "3cfba217196c66efdb4c65022f45e5aaa982ef904402def37d55a78596ccc229",
+    "prompt_sha256": "bc4f919a9208dabaf36b9419e70b071c7a105c38bf1893e7b1bb26483ef13433",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmptqfdw500.py\", line 17, in <module>\n    assert is_palindrome('A man, a plan, a canal: Panama') is True and is_palindrome('race a car') is False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 21,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 303,
+      "prompt_tokens": 52,
+      "total_tokens": 355
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "要计算第 $n$ 个斐波那契数，我们可以采用自底向上的动态规划方法。\n\n### 推理过程\n1. **基础情况**：\n   - 当 $n = 0$ 时，返回 $0$。\n   - 当 $n = 1$ 时，返回 $1$。\n\n2. **递归关系**：\n   - 对于 $n > 1$，第 $n$ 个斐波那契数等于前一个数（$n-1$）加上再前一个数（$n-2$）。\n   - 即 $F(n) = F(n-1) + F(n-2)$。\n\n3. **执行计算**：\n   - 从 $n = 2$ 开始，按顺序计算 $F(2), F(3), \\dots, F(n)$。\n   - 使用一个变量 `a` 存储 $F(0)$，另一个变量 `b` 存储 $F(1)$。\n   - 从 $i = 2$ 到 $n$，更新 `a` 和 `b` 的值。\n   - 最终结果存储在 `b` 中。\n\n### 最终答案\n```python\ndef fibonacci(n):\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b",
+    "prediction_sha256": "fb6e2593005d2201c9f092fe8e33ceb17fe519ab1570d6deba71c38fb1f2e1a9",
+    "prompt_sha256": "4d09d641bb5a02b8a21d5ff2da4d9ced90e8c2fb2a755d180927caf97114d909",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmparnx1oeg.py\", line 1\n    要计算第 $n$ 个斐波那契数，我们可以采用自底向上的动态规划方法。\n                   ^\nSyntaxError: invalid character '，' (U+FF0C)\n",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 22,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 344,
+      "prompt_tokens": 62,
+      "total_tokens": 406
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "要合并两个升序列表 `a` 和 `b` 并返回新的升序列表，可以使用 Python 中的 `heapq` 模块来实现。\n\n### 推理过程\n1. **问题定义**：给定两个已排序的列表 `a` 和 `b`，要求返回一个合并后的升序列表。\n2. **算法选择**：由于两个列表都按升序排列，可以使用“合并两个有序列表”的算法，类似于归并排序中的合并步骤。\n3. **实现方法**：\n   - 使用 `heapq` 模块中的 `heapq.merge` 函数，它可以直接合并两个升序列表。\n   - 或者手动实现一个迭代器，将两个列表按顺序合并。\n4. **验证**：\n   - 对于 `a = [1, 3, 5]` 和 `b = [2, 4, 6]`，结果应为 `[1, 2, 3, 4, 5, 6]`。\n   - 对于 `a = []` 和 `b = [1]`，结果应为 `[1]`。\n   - 对于 `a = [1, 2]` 和 `b = [3, 4]`，结果应为 `[1, 2, 3, 4]`。\n\n### 最终答案\n```python\nimport heapq\ndef merge_sorted(a, b):\n    return list(heapq.merge(a, b))\n```",
+    "prediction_sha256": "c11f97470163390ec31b78d21bf9baeb45c6d36d50fb875572ff0e7837ca66b9",
+    "prompt_sha256": "1a017b7a9846bb3cbbe0b715b0cf0f1b8659881af8c02f2d195afb5d69f09230",
+    "reason": "Unit tests passed",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 23,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 52,
+      "total_tokens": 379
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "函数 `count_vowels(s)` 统计字符串中元音字母（a, e, i, o, u，不区分大小写）的个数。",
+    "prediction_sha256": "08fa8b40bdf98a40ef837a4c9ea4451ca833bcac9054eee8bf95bcc954a31434",
+    "prompt_sha256": "32f02ce54f8ea63af83518fcd23c3e507dbebe1b6a821dfa99e9fd83a0634f92",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmp56sbl814.py\", line 1\n    函数 `count_vowels(s)` 统计字符串中元音字母（a, e, i, o, u，不区分大小写）的个数。\n                                   ^\nSyntaxError: invalid character '（' (U+FF08)\n",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 24,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 64,
+      "total_tokens": 99
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "下面是对给定问题的准确结论。",
+    "prediction_sha256": "ca222abd205768592274a598e1684f4462ea510245beb8af372fe8cd7605a6a8",
+    "prompt_sha256": "c87483e2a93d12324dc48edeaa9002d49fe17df7c22924e6edfe70d9e995ea2c",
+    "reason": "Assertion/Runtime Error:   File \"/tmp/tmpz1gi6kn0.py\", line 1\n    下面是对给定问题的准确结论。\n                 ^\nSyntaxError: invalid character '。' (U+3002)\n",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 25,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 52,
+      "total_tokens": 60
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "要找到第一个不重复字符的索引，我们可以使用 Python 的 `dict` 来跟踪每个字符是否已出现。\n\n### 推理过程\n1. **初始化**：创建一个空的字典 `seen` 来存储已遇到的字符及其索引。\n2. **遍历输入**：按顺序遍历字符串 `s` 中的每个字符。\n3. **检查重复性**：\n   - 对于当前字符 `char`，检查它是否已在 `seen` 中。\n   - 如果已存在，则跳过该字符（因为它是重复的）。\n   - 如果不存在，说明这是第一个不重复字符，记录其索引并返回。\n4. **处理无结果**：如果遍历完所有字符仍未找到不重复字符，返回 -1。\n\n### 代码实现\n```python\ndef first_unique_char(s):\n    seen = {}\n    for idx, char in enumerate(s):\n        if char in seen:\n            continue\n        seen[char] = idx\n        return idx\n    return -1\n```",
+    "prediction_sha256": "4ea25cf868bc20664b2d49337c63b7a1c939b8bf0948eab01ff3061c8b541c99",
+    "prompt_sha256": "dc804af9200bf24f389d917fc71602c4a0e4cd4c53eab7acd15d2b70ee132652",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmp4mbtrbl7.py\", line 11, in <module>\n    assert first_unique_char('leetcode') == 0 and first_unique_char('aabb') == -1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 26,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 52,
+      "total_tokens": 276
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "下面是一个使用欧几里得算法（辗转相除法）计算两个正整数最大公约数的 Python 函数实现：\n\n```python\ndef gcd(a, b):\n    \"\"\"\n    计算两个正整数 a 和 b 的最大公约数。\n    \n    参数:\n        a - 第一个正整数\n        b - 第二个正整数\n    \n    返回:\n        最大公约数\n    \"\"\"\n    # 确保 a >= b，交换位置保证非负\n    a, b = max(a, b), min(a, b)\n    \n    # 欧几里得算法\n    while b != 0:\n        a, b = b, a % b\n    return a\n```",
+    "prediction_sha256": "7cb853f6384c58def5b8841e38fb50d1183b88110ab7bb5f6f63483924374b8b",
+    "prompt_sha256": "ddf1cf6b2ee6c554fa6995cb64ee9041b7e059b6b73408c111142a93a866a0c4",
+    "reason": "Unit tests passed",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 27,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 156,
+      "prompt_tokens": 52,
+      "total_tokens": 208
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "```python\ndef chunk_list(lst, size):\n    \"\"\"\n    按指定大小切分列表。\n    \n    参数:\n    lst - 可迭代对象\n    size - 每份的大小\n    \n    返回:\n    [ [ ... ], [ ... ], ... ] - 切分后的结果\n    \"\"\"\n    if size <= 0:\n        raise ValueError(\"size 必须为正整数\")\n    \n    result = []\n    for i in range(0, len(lst), size):\n        result.append(lst[i:i + size])\n    return result\n```",
+    "prediction_sha256": "7fd2c5d69400f7efe4133a12e151642c6b41f4cd2304b6a0b63e2af881bbf375",
+    "prompt_sha256": "13b766fc471cada3855c6d78a381f333eedf9d18c3f2d1a0c0d8b889532e41d3",
+    "reason": "Unit tests passed",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 28,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 126,
+      "prompt_tokens": 51,
+      "total_tokens": 177
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "要解决“去重后的第二大整数”问题，我们可以采用一种简单且高效的线性扫描方法。\n\n### 推理过程\n1.  **初始化**：首先定义一个空列表 `result` 用于存储找到的数字。\n2.  **遍历输入**：对输入的 `nums` 列表中的每个元素执行以下操作：\n    - 如果该元素已经存在于 `result` 中，则跳过（因为去重要求）。\n    - 如果 `result` 为空，直接将该元素加入 `result`。\n    - 否则，如果该元素大于 `result` 中的最大值，则替换该最大值。\n3.  **返回结果**：\n    - 若 `result` 中只有一个元素，则返回 `None`（表示不存在第二大值）。\n    - 若 `result` 中有两个元素，则返回较小的那个（即第二大值）。\n    - 若 `result` 中有三个或更多元素，则返回最小的那个（即第三大值）。\n\n### 代码实现\n```python\ndef second_largest(nums):\n    result = []\n    for num in nums:\n        if num in result:\n            continue\n        if not result:\n            result.append(num)\n        else:\n            if num > result[-1]:\n                result[-1] = num\n    if len(result) < 2:\n        return None\n    return result[1]\n```",
+    "prediction_sha256": "92d1e99c14be189b27a971c8e1c3f2fb980da0f57cb6df0fb3260d44bd45323d",
+    "prompt_sha256": "ebd1d841140f81bb7b469d99b70fd67892ed367d292ba28038f402219edcd7d8",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpj2ez02so.py\", line 16, in <module>\n    assert second_largest([4, 1, 4, 3]) == 3 and second_largest([5, 5]) is None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+    "sample_index": 29,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 311,
+      "prompt_tokens": 50,
+      "total_tokens": 361
+    }
+  }
+]

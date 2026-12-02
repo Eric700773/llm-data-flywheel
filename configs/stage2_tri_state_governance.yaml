@@ -1,0 +1,60 @@
+project_name: stage2-tri-state-post-training-governance
+executor_type: default
+
+inputs:
+  sft: ./custom_pipeline/data/stage2_tri_state/sft.jsonl
+  dpo: ./custom_pipeline/data/stage2_tri_state/dpo.jsonl
+  rlvr: ./custom_pipeline/data/stage2_tri_state/rlvr.jsonl
+
+export_dir: ./custom_pipeline/evidence/stage2_tri_state/outputs
+np: 1
+use_cache: false
+
+common:
+  pii_redaction_mapper:
+    mask_paths: true
+    mask_emails: true
+    mask_secrets: true
+    mask_ids: true
+    mask_phones: true
+    mask_id_cards: true
+    mask_pem: true
+    mask_jwt: true
+    mask_ips: true
+    mask_macs: true
+
+  prompt_deduplication:
+    document_deduplicator:
+      lowercase: false
+      ignore_non_character: false
+    document_minhash_deduplicator:
+      tokenization: space
+      window_size: 5
+      lowercase: true
+      num_permutations: 64
+      jaccard_threshold: 0.65
+      num_bands: 8
+      num_rows_per_band: 8
+
+validators:
+  sft_schema_ast_filter:
+    messages_key: messages
+    code_key: code
+    language_key: code_language
+  dpo_pair_hygiene_filter:
+    prompt_key: prompt
+    chosen_key: chosen
+    rejected_key: rejected
+    chosen_score_key: chosen_score
+    rejected_score_key: rejected_score
+    max_length_ratio: 1.5
+    min_score_margin: 0.2
+  rlvr_verifiability_filter:
+    task_type_key: task_type
+    prompt_key: prompt
+    ground_truth_key: ground_truth
+    tests_key: tests
+    solution_key: solution
+    pass_rate_key: pass_rate
+    min_pass_rate: 0.1
+    max_pass_rate: 0.9

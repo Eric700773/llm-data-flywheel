@@ -1,0 +1,602 @@
+[
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "240",
+    "prediction_sha256": "6af1f692e9496c6d0b668316eccb93276ae6b6774fa728aac31ff40a38318760",
+    "prompt_sha256": "0845d98e9c0e4ac67fd57813ccda3cb46e5ee6ec2ff7b5ff1b1356254add3c29",
+    "reason": "Expected 216.0, got 240.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 0,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 75,
+      "total_tokens": 79
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "4",
+    "prediction_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "prompt_sha256": "b2292820c206b51fb5a55152b999a897c4158fdbc940c8ae1efbf8e39324f35f",
+    "reason": "Matched numeric 4.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 1,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 76,
+      "total_tokens": 78
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "280",
+    "prediction_sha256": "7f0a22117f8fe0172cf9209ff622b64a51aaeda21d58b5b62685a93dbe2dad25",
+    "prompt_sha256": "20c5f67f7b47ac22ec9ca2a1ade63fc524413f4329e0a76e164518262c76cc86",
+    "reason": "Expected 4800.0, got 280.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 2,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 59,
+      "total_tokens": 63
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "50",
+    "prediction_sha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+    "prompt_sha256": "0a4bc135824a473403a760e0d59ff7debef38999ca323290301901d7edb5b715",
+    "reason": "Expected 440.0, got 50.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 3,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 55,
+      "total_tokens": 58
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "81",
+    "prediction_sha256": "5316ca1c5ddca8e6ceccfce58f3b8540e540ee22f6180fb89492904051b3d531",
+    "prompt_sha256": "2fdb25d71c89d4c69299369e9d669a8167e344363ce9ac0c68bf0502bee3e1f7",
+    "reason": "Expected 29.0, got 81.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 4,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 49,
+      "total_tokens": 52
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "20",
+    "prediction_sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+    "prompt_sha256": "1a397fba5390bd9a6a016ca2e9636bfde31f8d46a575b24d2c5f781f4a096c2f",
+    "reason": "Expected 8.0, got 20.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 5,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 71,
+      "total_tokens": 74
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "24",
+    "prediction_sha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db",
+    "prompt_sha256": "62f18ab42cf4c1451aa81d5913fff36de1f25c446944ff56a7d2394757198730",
+    "reason": "Expected 15.0, got 24.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 6,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 65,
+      "total_tokens": 68
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "45",
+    "prediction_sha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c",
+    "prompt_sha256": "3bd4d760032547a76b2d78749f9380fe0ba8fe7acafb5d5d5b8a3da045ca582d",
+    "reason": "Expected 20.0, got 45.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 7,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 63,
+      "total_tokens": 66
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "平均速度是 72.5 km/h。",
+    "prediction_sha256": "30026e85311c1611d4f7093b710cd54c0f8169aaa71047c12b7bacfcdcba503a",
+    "prompt_sha256": "30d68ea4f8d000f55690fb3e39b99f7967c644ae9cad92b6d8a8cda3b07f6729",
+    "reason": "Expected 74.0, got 72.5",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 8,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 65,
+      "total_tokens": 77
+    }
+  },
+  {
+    "category": "math_reasoning",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "9",
+    "prediction_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+    "prompt_sha256": "4ca177f189abe3ded872bccb1f89e833be708de5d1550aa9e59a2d80272bfc3a",
+    "reason": "Expected 14.0, got 9.0",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 9,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 55,
+      "total_tokens": 57
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": false,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"person\": \"张伟\", \"city\": \"上海\", \"role\": \"高级算法工程师\"}",
+    "prediction_sha256": "a1da3772bc5fce2905b5bb22920f0d15808953d436c144d354ca2da068b55fe4",
+    "prompt_sha256": "6b43d9852d88dac915604d213364b67008c7830c016c4c8a30f54fedf0f348fb",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 10,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 66,
+      "total_tokens": 87
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"order_id\": \"ORD-9921\", \"amount\": 128.5, \"currency\": \"美元\"}",
+    "prediction_sha256": "3c5cfa5ebc624992acc500ad1ba9426040940f1af7a91f37a7d42e7ceda11c83",
+    "prompt_sha256": "e0143ccf724e525155f3caf617255a2bd4073eeb7e224df73e5f53ad17bdde5a",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 11,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 29,
+      "prompt_tokens": 76,
+      "total_tokens": 105
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"code\": 429, \"name\": \"Too Many Requests\", \"retryable\": true}",
+    "prediction_sha256": "eb3a1aa67fa5027972579f4653f7ac7510640a9f74a9e0f78ed78361348dc759",
+    "prompt_sha256": "821f1925aa82c1a75a96f803718e8cf403e8acdb9d2b5a9de706acd6c85adf08",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 12,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 61,
+      "total_tokens": 84
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"sentiment\": \"negative\", \"confidence\": 0.95}",
+    "prediction_sha256": "3be926c7a8bb394d559fc1a0ee247c34c2e9466d0cd8478bb4e39ed4e013741a",
+    "prompt_sha256": "f3aaa9a9f5ece45a08de4e71b5ab2e7342073f94b3c7bf35545fe82e605631af",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 13,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 66,
+      "total_tokens": 83
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"host\": \"192.0.2.1\", \"port\": 5432, \"ssl\": true}",
+    "prediction_sha256": "54bbe0d948f22dee07cff09e7a6b23874bb09657e419ccf8ba8c55ac724dfc71",
+    "prompt_sha256": "7c4e3b5e618bb374f6ac5756e3d64ca1a10e055693e75d45c41ca5b3d61427bf",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 14,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 29,
+      "prompt_tokens": 53,
+      "total_tokens": 82
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"date\": \"2026年11月24日\", \"event\": \"大模型评测技术峰会\"}",
+    "prediction_sha256": "dc94637a7311b34488feba9b534138bc2e5207db7c73821ed3bba615cc2fede4",
+    "prompt_sha256": "51eb7c002e9a11374a7d046e49cfbf9e3e005923369140a9d66fb5005a1f2261",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 15,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 27,
+      "prompt_tokens": 68,
+      "total_tokens": 95
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"risk_level\": \"high\", \"action\": \"block\"}",
+    "prediction_sha256": "c8c313b0b7aebbe1d9ce9e1e98bbb53d7554550f6046082ca2d4fd72fcac7962",
+    "prompt_sha256": "cb308d5c1a671a02c97152940ba2f07f43a98b8efa702364713c5685af039e8f",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 16,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 58,
+      "total_tokens": 72
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"error_code\": \"401\", \"module\": \"auth\"}",
+    "prediction_sha256": "692e22cbdd65367c95d70a1ea43a42b53a44d1b217678765701dee57d8f17fc7",
+    "prompt_sha256": "139acfdfe4b0dd303ddf273df9c31e39e7325562ce8793cb8857b6e2a906bb07",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 17,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 63,
+      "total_tokens": 79
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"sku\": \"SKU-778\", \"stock\": 0}",
+    "prediction_sha256": "5f95bb98ce1fae081de3893b7a7ffe2b7f707bb3c65e324f4185f85eac6082cb",
+    "prompt_sha256": "25571799962d673024d7b741d04df1337b8fc2ce039a4254eac0c307652c2817",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 18,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 59,
+      "total_tokens": 76
+    }
+  },
+  {
+    "category": "json_instruction",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": true,
+    "prediction": "{\"owner\": \"李明\", \"deadline\": \"本周五\"}",
+    "prediction_sha256": "355a38882efd5320db4a72bbb4f6884e930794a4b52a9232496840d95fa292ed",
+    "prompt_sha256": "15d495267e73be41552ecc58464d41115d54cb2e0e8c1fc98b913b0572496881",
+    "reason": "Valid JSON structure",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 19,
+    "score": 1.0,
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 55,
+      "total_tokens": 69
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "6c5306a9576528ca96934f62b6fbe4d695709e458296127b7fee44f576b97bd5",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmphmf8e50u.py\", line 4, in <module>\n    assert two_sum([2, 7, 11, 15], 9) == [0, 1]\n           ^^^^^^^\nNameError: name 'two_sum' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 20,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 55,
+      "total_tokens": 56
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "bc4f919a9208dabaf36b9419e70b071c7a105c38bf1893e7b1bb26483ef13433",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpmw2cooxk.py\", line 4, in <module>\n    assert is_palindrome('A man, a plan, a canal: Panama') is True and is_palindrome('race a car') is False\n           ^^^^^^^^^^^^^\nNameError: name 'is_palindrome' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 21,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 52,
+      "total_tokens": 53
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "4d09d641bb5a02b8a21d5ff2da4d9ced90e8c2fb2a755d180927caf97114d909",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmp5k57z518.py\", line 4, in <module>\n    assert fibonacci(0) == 0 and fibonacci(6) == 8\n           ^^^^^^^^^\nNameError: name 'fibonacci' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 22,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 62,
+      "total_tokens": 63
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "1a017b7a9846bb3cbbe0b715b0cf0f1b8659881af8c02f2d195afb5d69f09230",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpacu7nqut.py\", line 4, in <module>\n    assert merge_sorted([1, 3, 5], [2, 4, 6]) == [1, 2, 3, 4, 5, 6]\n           ^^^^^^^^^^^^\nNameError: name 'merge_sorted' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 23,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 52,
+      "total_tokens": 53
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "32f02ce54f8ea63af83518fcd23c3e507dbebe1b6a821dfa99e9fd83a0634f92",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpii14l3j2.py\", line 4, in <module>\n    assert count_vowels('Evaluation Harness') == 8\n           ^^^^^^^^^^^^\nNameError: name 'count_vowels' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 24,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 64,
+      "total_tokens": 65
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "c87483e2a93d12324dc48edeaa9002d49fe17df7c22924e6edfe70d9e995ea2c",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmp2ldi14jr.py\", line 4, in <module>\n    assert flatten_list([[1, 2], [3], [4, 5]]) == [1, 2, 3, 4, 5]\n           ^^^^^^^^^^^^\nNameError: name 'flatten_list' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 25,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 52,
+      "total_tokens": 53
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "dc804af9200bf24f389d917fc71602c4a0e4cd4c53eab7acd15d2b70ee132652",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpfztxbldi.py\", line 4, in <module>\n    assert first_unique_char('leetcode') == 0 and first_unique_char('aabb') == -1\n           ^^^^^^^^^^^^^^^^^\nNameError: name 'first_unique_char' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 26,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 52,
+      "total_tokens": 53
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "ddf1cf6b2ee6c554fa6995cb64ee9041b7e059b6b73408c111142a93a866a0c4",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpb7fj99f4.py\", line 4, in <module>\n    assert gcd(48, 18) == 6\n           ^^^\nNameError: name 'gcd' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 27,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 52,
+      "total_tokens": 53
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "13b766fc471cada3855c6d78a381f333eedf9d18c3f2d1a0c0d8b889532e41d3",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpwv4ch_9b.py\", line 4, in <module>\n    assert chunk_list([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]\n           ^^^^^^^^^^\nNameError: name 'chunk_list' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 28,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 51,
+      "total_tokens": 52
+    }
+  },
+  {
+    "category": "code_sandbox",
+    "exposed_to_A": true,
+    "finish_reason": "stop",
+    "historical_clean_subset": true,
+    "independent_unseen": false,
+    "passed": false,
+    "prediction": "",
+    "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt_sha256": "ebd1d841140f81bb7b469d99b70fd67892ed367d292ba28038f402219edcd7d8",
+    "reason": "Assertion/Runtime Error: Traceback (most recent call last):\n  File \"/tmp/tmpujz4n0hj.py\", line 4, in <module>\n    assert second_largest([4, 1, 4, 3]) == 3 and second_largest([5, 5]) is None\n           ^^^^^^^^^^^^^^\nNameError: name 'second_largest' is not defined\n",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 29,
+    "score": 0.0,
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 50,
+      "total_tokens": 51
+    }
+  }
+]

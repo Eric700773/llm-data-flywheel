@@ -1,0 +1,3 @@
+# L3 uses the exact Stage 3 Python environment plus a pinned external GPT-2
+# quantized ONNX model in the WSL user cache. Reproduce with stage4 lock.
+-r requirements-stage4.lock

@@ -1,0 +1,38 @@
+{
+  "adapter_config_sha256": "f4d17070134de74a551c18bccee6165c65dea18a650d2e5917e3e7fe8c719b25",
+  "adapter_sha256": "0e114a86d8e32286f746e5ffb0517cd307c7db0ad812d9b15421b86f612747ab",
+  "claim_boundary": "Static probes were exposed to A; historical Clean labels are not clean for this comparison. Dynamic prompts are entity/distractor variants, not independent unseen tasks. GSM8K is frozen request replay, not a new native lm-eval run.",
+  "environment": {
+    "bitsandbytes": "0.50.2",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "peft": "0.21.3",
+    "torch": "2.10.0+cu126",
+    "torch_cuda": "12.6",
+    "transformers": "5.9.0"
+  },
+  "generation": {
+    "enable_thinking": false,
+    "load_in_4bit": true,
+    "max_tokens": 512,
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "group": "A",
+  "gsm_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "gsm_sample_log_sha256": "b530b46de47f3f34adf4df4d90c983c901d1bfd7b78858d24238289aa613643a",
+  "judge_sha256": "cf394eabe62c86a86d21c0e4d842329ebab78d2e092aa9f7d82b4d61ed510adb",
+  "perturbation_sha256": "596c3f8952e8f491bb668396a14d3e4a2cbdb2f63a1b7f8714e9a89002f51386",
+  "schema_version": 2,
+  "static_sha256": "7840a2d6fac44a8650cae12cd9800aecd16cc040b0db6d61084d3460cd85274e"
+}

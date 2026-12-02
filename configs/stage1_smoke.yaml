@@ -1,0 +1,17 @@
+project_name: stage1-text-smoke
+executor_type: default
+
+dataset_path: ./custom_pipeline/data/stage1_smoke_input.jsonl
+export_path: ./custom_pipeline/evidence/stage1_smoke_output.jsonl
+
+np: 1
+use_cache: false
+keep_stats_in_res_ds: false
+
+process:
+  - text_length_filter:
+      min_len: 20
+      max_len: 200
+  - document_deduplicator:
+      lowercase: false
+      ignore_non_character: false

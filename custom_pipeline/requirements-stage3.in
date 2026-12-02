@@ -1,0 +1,4 @@
+# Stage 3 / L2 CPU-only semantic retrieval inputs.
+# Reproduce the exact environment from requirements-stage3.lock.
+fastembed==0.9.1
+onnxruntime==1.32.0

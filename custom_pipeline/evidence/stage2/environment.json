@@ -1,0 +1,11 @@
+{
+  "kernel": "6.18.40.1-microsoft-standard-WSL2",
+  "logical_cores": 24,
+  "machine": "x86_64",
+  "physical_cores": 12,
+  "platform": "Linux",
+  "python": "3.12.13",
+  "total_memory_gib": 7.64,
+  "virtual_environment": "$HOME/.virtualenvs/data-juicer-clean",
+  "filesystem": "ext4"
+}

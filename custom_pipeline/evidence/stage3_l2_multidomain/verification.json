@@ -1,0 +1,1284 @@
+{
+  "boundary_evidence": {
+    "counts": {
+      "code": {
+        "intercepted": 2,
+        "released": 2
+      },
+      "math": {
+        "intercepted": 2,
+        "released": 2
+      },
+      "text": {
+        "intercepted": 2,
+        "released": 2
+      }
+    },
+    "path": "custom_pipeline/evidence/stage3_l2_multidomain/boundary_samples.jsonl",
+    "records": 12,
+    "sha256": "50ededbd4131142f5262b2f019bbc7c9fc9567c1aa2817a1727cfbfc5cfe223c"
+  },
+  "checks": {
+    "boundary_has_two_each_decision_per_domain": true,
+    "deepseek_api_not_called": true,
+    "input_has_90_records": true,
+    "three_domains_have_30_records": true,
+    "truth_is_sidecar_only": true
+  },
+  "overall": {
+    "final_cascade": {
+      "errors": [
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-shopping-discount-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-work-crews-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-recipe-scaling-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-tank-flow-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-class-allocation-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-compound-growth-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-mixture-concentration-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-palindrome-normalization-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-sliding-window-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-tree-level-order-hard_negative"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-dedup-sort-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-balanced-brackets-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-balanced-brackets-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-merge-intervals-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-lru-cache-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-topological-order-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-topological-order-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-run-length-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-run-length-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-matrix-rotation-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-matrix-rotation-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-causal-vs-correlation-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-causal-vs-correlation-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-constitutional-review-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-bayesian-evidence-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-language-change-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-language-change-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-ecosystem-keystone-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-ecosystem-keystone-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-archival-bias-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-distributed-consensus-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-distributed-consensus-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-art-restoration-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-antibiotic-resistance-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-antibiotic-resistance-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-translation-equivalence-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-translation-equivalence-hard_negative"
+        }
+      ],
+      "fn": 22,
+      "fp": 15,
+      "fpr": 0.5,
+      "hard_negative_fpr": 0.5,
+      "precision": 0.7169811320754716,
+      "recall": 0.6333333333333333,
+      "tn": 15,
+      "tp": 38
+    },
+    "ngram": {
+      "errors": [
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-shopping-discount-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-travel-speed-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-travel-speed-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-work-crews-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-recipe-scaling-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-tank-flow-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-tank-flow-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-ticket-revenue-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-ticket-revenue-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-class-allocation-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-compound-growth-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-mixture-concentration-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-mixture-concentration-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-schedule-overlap-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-schedule-overlap-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-palindrome-normalization-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-sliding-window-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-sliding-window-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-tree-level-order-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-dedup-sort-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-balanced-brackets-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-merge-intervals-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-lru-cache-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-topological-order-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-run-length-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-matrix-rotation-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-causal-vs-correlation-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-constitutional-review-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-bayesian-evidence-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-language-change-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-ecosystem-keystone-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-archival-bias-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-distributed-consensus-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-art-restoration-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-antibiotic-resistance-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-translation-equivalence-semantic_rewrite"
+        }
+      ],
+      "fn": 30,
+      "fp": 6,
+      "fpr": 0.2,
+      "hard_negative_fpr": 0.2,
+      "precision": 0.8333333333333334,
+      "recall": 0.5,
+      "tn": 24,
+      "tp": 30
+    },
+    "semantic_reviewer": {
+      "errors": [
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "math-shopping-discount-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-work-crews-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-recipe-scaling-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-tank-flow-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-class-allocation-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-compound-growth-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "math-mixture-concentration-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-palindrome-normalization-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-sliding-window-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-tree-level-order-hard_negative"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-dedup-sort-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-balanced-brackets-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-balanced-brackets-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-merge-intervals-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-lru-cache-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-topological-order-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-topological-order-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-run-length-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-run-length-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "code-matrix-rotation-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "code-matrix-rotation-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-causal-vs-correlation-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-causal-vs-correlation-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-constitutional-review-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-bayesian-evidence-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-language-change-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-language-change-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-ecosystem-keystone-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-ecosystem-keystone-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-archival-bias-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-distributed-consensus-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-distributed-consensus-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-art-restoration-semantic_rewrite"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-antibiotic-resistance-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-antibiotic-resistance-hard_negative"
+        },
+        {
+          "category": "semantic_rewrite",
+          "error": "false_negative",
+          "sample_id": "text-translation-equivalence-semantic_rewrite"
+        },
+        {
+          "category": "hard_negative",
+          "error": "false_positive",
+          "sample_id": "text-translation-equivalence-hard_negative"
+        }
+      ],
+      "fn": 22,
+      "fp": 15,
+      "fpr": 0.5,
+      "hard_negative_fpr": 0.5,
+      "precision": 0.7169811320754716,
+      "recall": 0.6333333333333333,
+      "tn": 15,
+      "tp": 38
+    }
+  },
+  "per_domain": {
+    "code": {
+      "final_cascade": {
+        "errors": [
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-palindrome-normalization-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-sliding-window-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-tree-level-order-hard_negative"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-dedup-sort-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-balanced-brackets-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-balanced-brackets-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-merge-intervals-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-lru-cache-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-topological-order-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-topological-order-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-run-length-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-run-length-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-matrix-rotation-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-matrix-rotation-hard_negative"
+          }
+        ],
+        "fn": 7,
+        "fp": 7,
+        "fpr": 0.7,
+        "hard_negative_fpr": 0.7,
+        "precision": 0.65,
+        "recall": 0.65,
+        "tn": 3,
+        "tp": 13
+      },
+      "ngram": {
+        "errors": [
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-palindrome-normalization-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-sliding-window-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-sliding-window-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-tree-level-order-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-dedup-sort-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-balanced-brackets-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-merge-intervals-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-lru-cache-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-topological-order-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-run-length-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-matrix-rotation-semantic_rewrite"
+          }
+        ],
+        "fn": 10,
+        "fp": 1,
+        "fpr": 0.1,
+        "hard_negative_fpr": 0.1,
+        "precision": 0.9090909090909091,
+        "recall": 0.5,
+        "tn": 9,
+        "tp": 10
+      },
+      "semantic_reviewer": {
+        "errors": [
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-palindrome-normalization-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-sliding-window-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-tree-level-order-hard_negative"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-dedup-sort-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-balanced-brackets-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-balanced-brackets-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-merge-intervals-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-lru-cache-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-topological-order-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-topological-order-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-run-length-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-run-length-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "code-matrix-rotation-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "code-matrix-rotation-hard_negative"
+          }
+        ],
+        "fn": 7,
+        "fp": 7,
+        "fpr": 0.7,
+        "hard_negative_fpr": 0.7,
+        "precision": 0.65,
+        "recall": 0.65,
+        "tn": 3,
+        "tp": 13
+      }
+    },
+    "math": {
+      "final_cascade": {
+        "errors": [
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-shopping-discount-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-work-crews-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-recipe-scaling-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-tank-flow-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-class-allocation-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-compound-growth-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-mixture-concentration-semantic_rewrite"
+          }
+        ],
+        "fn": 6,
+        "fp": 1,
+        "fpr": 0.1,
+        "hard_negative_fpr": 0.1,
+        "precision": 0.9333333333333333,
+        "recall": 0.7,
+        "tn": 9,
+        "tp": 14
+      },
+      "ngram": {
+        "errors": [
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-shopping-discount-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-travel-speed-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-travel-speed-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-work-crews-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-recipe-scaling-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-tank-flow-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-tank-flow-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-ticket-revenue-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-ticket-revenue-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-class-allocation-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-compound-growth-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-mixture-concentration-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-mixture-concentration-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-schedule-overlap-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-schedule-overlap-hard_negative"
+          }
+        ],
+        "fn": 10,
+        "fp": 5,
+        "fpr": 0.5,
+        "hard_negative_fpr": 0.5,
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "tn": 5,
+        "tp": 10
+      },
+      "semantic_reviewer": {
+        "errors": [
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "math-shopping-discount-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-work-crews-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-recipe-scaling-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-tank-flow-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-class-allocation-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-compound-growth-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "math-mixture-concentration-semantic_rewrite"
+          }
+        ],
+        "fn": 6,
+        "fp": 1,
+        "fpr": 0.1,
+        "hard_negative_fpr": 0.1,
+        "precision": 0.9333333333333333,
+        "recall": 0.7,
+        "tn": 9,
+        "tp": 14
+      }
+    },
+    "text": {
+      "final_cascade": {
+        "errors": [
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-causal-vs-correlation-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-causal-vs-correlation-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-constitutional-review-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-bayesian-evidence-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-language-change-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-language-change-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-ecosystem-keystone-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-ecosystem-keystone-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-archival-bias-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-distributed-consensus-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-distributed-consensus-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-art-restoration-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-antibiotic-resistance-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-antibiotic-resistance-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-translation-equivalence-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-translation-equivalence-hard_negative"
+          }
+        ],
+        "fn": 9,
+        "fp": 7,
+        "fpr": 0.7,
+        "hard_negative_fpr": 0.7,
+        "precision": 0.6111111111111112,
+        "recall": 0.55,
+        "tn": 3,
+        "tp": 11
+      },
+      "ngram": {
+        "errors": [
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-causal-vs-correlation-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-constitutional-review-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-bayesian-evidence-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-language-change-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-ecosystem-keystone-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-archival-bias-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-distributed-consensus-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-art-restoration-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-antibiotic-resistance-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-translation-equivalence-semantic_rewrite"
+          }
+        ],
+        "fn": 10,
+        "fp": 0,
+        "fpr": 0.0,
+        "hard_negative_fpr": 0.0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "tn": 10,
+        "tp": 10
+      },
+      "semantic_reviewer": {
+        "errors": [
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-causal-vs-correlation-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-causal-vs-correlation-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-constitutional-review-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-bayesian-evidence-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-language-change-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-language-change-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-ecosystem-keystone-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-ecosystem-keystone-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-archival-bias-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-distributed-consensus-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-distributed-consensus-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-art-restoration-semantic_rewrite"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-antibiotic-resistance-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-antibiotic-resistance-hard_negative"
+          },
+          {
+            "category": "semantic_rewrite",
+            "error": "false_negative",
+            "sample_id": "text-translation-equivalence-semantic_rewrite"
+          },
+          {
+            "category": "hard_negative",
+            "error": "false_positive",
+            "sample_id": "text-translation-equivalence-hard_negative"
+          }
+        ],
+        "fn": 9,
+        "fp": 7,
+        "fpr": 0.7,
+        "hard_negative_fpr": 0.7,
+        "precision": 0.6111111111111112,
+        "recall": 0.55,
+        "tn": 3,
+        "tp": 11
+      }
+    }
+  },
+  "prediction_sha256": "4f8086d70b1fc91a9c75393dba743b5a6f27c2123b2bd38d11e572178f48dba3",
+  "status": "passed"
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "16",
+    "prediction": "The family made $16 from the ducks.",
+    "prediction_sha256": "f39c5614239cc78c535e196a44451a484219a67a09f3640db10a774d202fbd2b",
+    "request_messages_sha256": "39c9e72da17ff187c86d7a5994966b150b96c20ad609f5a15cb5718fe8038ae8",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 0,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "18",
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 964,
+      "total_tokens": 975
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": true,
+    "flexible_value": "3",
+    "prediction": "The robe takes 2 bolts of blue fiber and half that amount of white fiber.\nThis means the white fiber cost is 2 / 2 = <<2/2=1>>1 bolt.\nThe total number of bolts is 2 + 1 = <<2+1=3>>3.\nThe robe takes 3 bolts in total.",
+    "prediction_sha256": "a7ecf3236ddec51e44e06e8a273b2640093a1f1cf9afa00d59744d12dd3c78e2",
+    "request_messages_sha256": "2cb536f04946495d9f23de6846a5757292df6dda4606dd8566433758e26d6d03",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 1,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "3",
+    "usage": {
+      "completion_tokens": 74,
+      "prompt_tokens": 1518,
+      "total_tokens": 1592
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "80000",
+    "prediction": "The profit is 150% of the $80,000 purchase price.",
+    "prediction_sha256": "a8307ac00eb2594c7d27e184fd4e53d28426320a119f319035ba503191784f77",
+    "request_messages_sha256": "3e0a96e0d989ccbb1aac196b24a9d49942790ec2c31b995754ba1f68c8a8dfeb",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 2,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "70000",
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 710,
+      "total_tokens": 731
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "3",
+    "prediction": "3 is the number of sprints.",
+    "prediction_sha256": "0b64d38d5d15d6d0ff3017c19e4829385f586f3fd1fcb06d0ec2d0a201edc98c",
+    "request_messages_sha256": "41963a88aac1308b4ebb489c34b91227e56fb86a402c662d5b7f8144529e30e7",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 3,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "540",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 745,
+      "total_tokens": 754
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "10",
+    "prediction": "The final meal of the day requires 10 cups of feed.",
+    "prediction_sha256": "2f81e98727852e27a6a017917aa949a8c2dddc45127eabafc050b6acf44f36ec",
+    "request_messages_sha256": "f7f9de9efaa2da7e9dc0868f1c1964c3e826e15c36a898149d37cf8cfdbe73c8",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 4,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "20",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 1071,
+      "total_tokens": 1086
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "10",
+    "prediction": "The cost for the first glass is $5.\nFor the second glass, the price is 60% of $5, which is $3.\nThis pattern continues for each subsequent glass.\nThe total cost is $5 + $3 + $1.5 + $1 + $0.5 + $0.25 + $0.125 + $0.0625 + $0.03125 + $0.015625 + $0.0078125 + $0.00390625 + $0.001953125 + $0.0009765625.\nThis adds up to $10.",
+    "prediction_sha256": "782a73385131f638c5b5b1758b688043eab2346e8e7bec1d2afb1556b71ccf7c",
+    "request_messages_sha256": "a06ce4240d6a2db073116c405c8c968a2619f357ccb65fe45aaee490d27870e3",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 5,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "64",
+    "usage": {
+      "completion_tokens": 165,
+      "prompt_tokens": 1017,
+      "total_tokens": 1182
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "120",
+    "prediction": "The total number of sheep is 120.",
+    "prediction_sha256": "1205355cf82d078b29aae358544b05ce8152de7af904aecebe145854cf538586",
+    "request_messages_sha256": "98e94e1ac9bd4e604d7702e1e48d4386c29069357701fe442831862698dc944f",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 6,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "260",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 1048,
+      "total_tokens": 1060
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "200",
+    "prediction": "The download takes 200 minutes.",
+    "prediction_sha256": "a0734f5ba31893688eb1311580ff20d13e6968b93c5fad5b4b865791c78b3e29",
+    "request_messages_sha256": "9a7bae9bcfb4f58ff8f3e66461f159710d9289f621da1e1d62c8252f19d7d271",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 7,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "160",
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 1288,
+      "total_tokens": 1298
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "270",
+    "prediction": "The distance from home at the end of the 4 hours is 270 miles.",
+    "prediction_sha256": "af5eed22951e4d8515a186745b56b549d7e3c34dda1f9f6eef02f1e96c75e21c",
+    "request_messages_sha256": "51d8ad45c36bd82680ebb601cdb89068db3b61ff724270eb06f0797a206b0218",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 8,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "45",
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 1244,
+      "total_tokens": 1264
+    }
+  },
+  {
+    "finish_reason": "stop",
+    "flexible": false,
+    "flexible_value": "540",
+    "prediction": "The total earnings for Eliza this week are $540.",
+    "prediction_sha256": "5ff829cbb189e25380e152777c6c9a2a68d2db1f3d9cd649dae3fcdeecc3d1b4",
+    "request_messages_sha256": "0576efc62baaf4f403e953d174b856db02b651f1b4c313d3a6ccbebe80f4a3ee",
+    "run_hash": "e22401b3b15ab2af2c5bd51f5b6e1844e492d84a2eefbef76ee6bc7427b845d6",
+    "sample_index": 9,
+    "strict": false,
+    "strict_value": null,
+    "target_value": "460",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 1099,
+      "total_tokens": 1114
+    }
+  }
+]

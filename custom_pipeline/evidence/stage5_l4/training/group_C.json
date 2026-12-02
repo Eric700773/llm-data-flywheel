@@ -1,0 +1,30 @@
+{
+  "adapter_logical_key": "l4-c-adapter",
+  "adapter_model_bytes": 2956152,
+  "dataset": {
+    "path": "custom_pipeline\\evidence\\stage5_l4\\datasets\\group_C.jsonl",
+    "sha256": "062aef52f6fe54ffd75ff304c8618c0562b4ef79f01a37ae954114e2a125a0e0"
+  },
+  "elapsed_seconds": 3716.545,
+  "epochs": 1,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "group": "C",
+  "learning_rate": 0.0002,
+  "loss_first": 3.0316317081451416,
+  "loss_last": 1.938711875482113e-06,
+  "loss_mean": 0.019140238885212196,
+  "max_length": 576,
+  "mock": false,
+  "optimizer_steps": 1776,
+  "peak_gpu_memory_bytes": 5315362304,
+  "quantization": {
+    "compute_dtype": "bfloat16",
+    "double_quant": true,
+    "load_in_4bit": true,
+    "type": "nf4"
+  },
+  "rank": 8,
+  "samples": 1776,
+  "seed": 42,
+  "status": "completed"
+}

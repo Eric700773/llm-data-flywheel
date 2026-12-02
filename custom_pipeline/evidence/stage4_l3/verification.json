@@ -1,0 +1,55 @@
+{
+  "artifact_hashes": {
+    "AUDIT_REPORT.md": {
+      "run-01": "7586b31376a34b252582e8f1c99d2ce4b68fc5a83ff8450a5eb2eea8e9ce9459",
+      "run-02": "7586b31376a34b252582e8f1c99d2ce4b68fc5a83ff8450a5eb2eea8e9ce9459"
+    },
+    "audit.json": {
+      "run-01": "e0cf55bd8c0e60f8aa8eb78837c9d50c445d24b968d9ec60ac314995f733c08f",
+      "run-02": "e0cf55bd8c0e60f8aa8eb78837c9d50c445d24b968d9ec60ac314995f733c08f"
+    },
+    "scores.jsonl": {
+      "run-01": "2150a82139df1ef3aefa542551fdc4e6a50199b86494c0f1bc770a0402b6e58d",
+      "run-02": "2150a82139df1ef3aefa542551fdc4e6a50199b86494c0f1bc770a0402b6e58d"
+    },
+    "selected.jsonl": {
+      "run-01": "dc2097864a37afda0e9532ff04775a8ea395aa0371d78daedbd673225a2d965c",
+      "run-02": "dc2097864a37afda0e9532ff04775a8ea395aa0371d78daedbd673225a2d965c"
+    }
+  },
+  "canonical_artifacts": {
+    "audit": {
+      "path": "custom_pipeline/evidence/stage4_l3/audit.json",
+      "sha256": "e0cf55bd8c0e60f8aa8eb78837c9d50c445d24b968d9ec60ac314995f733c08f"
+    },
+    "report": {
+      "path": "custom_pipeline/evidence/stage4_l3/AUDIT_REPORT.md",
+      "sha256": "7586b31376a34b252582e8f1c99d2ce4b68fc5a83ff8450a5eb2eea8e9ce9459"
+    }
+  },
+  "checks": {
+    "all_four_artifacts_sha256_identical": true,
+    "all_selected_scores_pass_ifd_and_repr": true,
+    "audit_internal_output_hashes_valid": true,
+    "ifd_kept_4295": true,
+    "ifd_rejected_3705": true,
+    "ifd_threshold_is_1": true,
+    "input_records_are_8000": true,
+    "partition_entropy_ratio_reported_honestly": true,
+    "selected_records_are_1776": true,
+    "selected_score_ids_identical": true,
+    "two_runs_completed": true,
+    "vendi_score_did_not_collapse": true
+  },
+  "core_metrics": {
+    "ifd_kept": 4295,
+    "ifd_rejected": 3705,
+    "input_records": 8000,
+    "partition_entropy_after": 3.17289168,
+    "partition_entropy_before": 3.19662517,
+    "selected_records": 1776,
+    "vendi_after": 1.34336317,
+    "vendi_before": 1.31599566
+  },
+  "status": "passed"
+}

@@ -1,0 +1,23 @@
+{
+  "environment": "$HOME/.virtualenvs/data-juicer-clean",
+  "filesystem": "ext4",
+  "installed_distribution_count": 64,
+  "installer": "uv",
+  "python": "3.12.13",
+  "source_install": false,
+  "source_execution": "locked checkout via custom text-only runner",
+  "optional_extras_installed": [],
+  "forbidden_heavy_modules": {
+    "av": false,
+    "cv2": false,
+    "pyspark": false,
+    "ray": false,
+    "torch": false,
+    "transformers": false
+  },
+  "compatibility_notes": [
+    "Pillow is present only because data_juicer/__init__.py imports PIL.ImageFile unconditionally.",
+    "The upstream core facade imports Ray paths eagerly even for the default executor.",
+    "The Stage 1 runner bypasses that facade and disables model-cache cleanup for model-free CPU operators."
+  ]
+}

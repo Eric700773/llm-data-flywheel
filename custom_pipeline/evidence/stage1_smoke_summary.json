@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "all_lengths_in_range": true,
+    "input_count_is_100": true,
+    "kept_ids_match_expected": true,
+    "output_count_is_90": true,
+    "output_texts_are_unique": true
+  },
+  "expected_removals": {
+    "below_min_length": 5,
+    "exact_duplicates": 5
+  },
+  "input": {
+    "path": "custom_pipeline/data/stage1_smoke_input.jsonl",
+    "records": 100,
+    "sha256": "77a070958a9a9b77a935b2af0d900d57b33b5c0fc3fd7f5a5c9ee04d9b996be9"
+  },
+  "output": {
+    "path": "custom_pipeline/evidence/stage1_smoke_output.jsonl",
+    "records": 90,
+    "sha256": "73cdda477008f3489961f4f745ccd7596591a2e389c0e2d11af3b02e6fe88636"
+  },
+  "recipe": "configs/stage1_smoke.yaml",
+  "removed_records": 10,
+  "runtime": {
+    "implementation": "CPython",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.12.13"
+  },
+  "status": "passed"
+}

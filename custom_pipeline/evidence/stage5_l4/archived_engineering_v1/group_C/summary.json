@@ -1,0 +1,59 @@
+{
+  "artifact_sha256": {
+    "dynamic": "f0262d9317ec406d58e573d2dd15b601f09b8c262f6b780597131e69b768a782",
+    "gsm8k_gate": "3e69ce2315eb2951a64bf30391b6c916a90f85d79cbdac3a731f060dd167bff4",
+    "static": "2f5e3ba099d33b340a4026a4e2325f6bbe5a056d9b4189368307949ca321598f"
+  },
+  "claim_boundary": "Static probes were exposed to A; historical Clean labels are not clean for this comparison. Dynamic prompts are entity/distractor variants, not independent unseen tasks. GSM8K is frozen request replay, not a new native lm-eval run.",
+  "group": "C",
+  "protocols": {
+    "entity_distractor_variant_30": {
+      "ci_95": [
+        0.133333,
+        0.466667
+      ],
+      "not_clean_for_A": true,
+      "pass_at_1": 0.3,
+      "samples": 30
+    },
+    "exposed_static_probe_30": {
+      "ci_95": [
+        0.333333,
+        0.666667
+      ],
+      "not_clean_for_A": true,
+      "pass_at_1": 0.5,
+      "samples": 30
+    },
+    "gsm8k_frozen_replay": {
+      "flexible_pass_at_1": 0.5,
+      "samples": 10,
+      "scope": "gate subset only",
+      "strict_ci_95": [
+        0.2,
+        0.8
+      ],
+      "strict_pass_at_1": 0.5
+    },
+    "historical_clean_static_28_exposed_to_A": {
+      "ci_95": [
+        0.357143,
+        0.714286
+      ],
+      "not_clean_for_A": true,
+      "pass_at_1": 0.5357142857142857,
+      "samples": 28
+    },
+    "historical_subset_dynamic_28_exposed_to_A": {
+      "ci_95": [
+        0.142857,
+        0.5
+      ],
+      "not_clean_for_A": true,
+      "pass_at_1": 0.32142857142857145,
+      "samples": 28
+    }
+  },
+  "run_hash": "bc6167c875ab59fb392ea105086a7c79c7d96b5d25f1f3ab9f6f26b532bf008a",
+  "status": "completed"
+}

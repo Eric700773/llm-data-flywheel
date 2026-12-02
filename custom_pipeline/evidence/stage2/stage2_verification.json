@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "all_measured_funnels_match_expected": true,
+    "benchmark_comparison_passed": true,
+    "benchmark_size_is_500": true,
+    "both_modes_measured": true,
+    "corpus_size_is_30000": true,
+    "dataset_level_ops_not_fused": true,
+    "fused_and_unfused_outputs_are_identical": true,
+    "heavy_and_optional_minhash_modules_absent": true,
+    "output_categories_match_expected": true,
+    "output_count_is_25500": true,
+    "upstream_fused_op_used": true
+  },
+  "contamination_stage_boundary": {
+    "intentionally_remaining_for_stage_3_semantic_review": {
+      "contamination_semantic_rewrite": 500
+    },
+    "ngram_detected_and_removed": {
+      "contamination_exact": 500,
+      "contamination_lexical_rewrite": 500
+    }
+  },
+  "environment_module_presence": {
+    "av": false,
+    "cv2": false,
+    "datasketch": false,
+    "pyspark": false,
+    "ray": false,
+    "scipy": false,
+    "torch": false,
+    "transformers": false
+  },
+  "expected_funnel": {
+    "after_exact_deduplication": 27500,
+    "after_level_1_basic_cleaning": 29000,
+    "after_level_3_ngram_decontamination": 25500,
+    "after_minhash_deduplication": 26500,
+    "input": 30000
+  },
+  "funnel_checks": {
+    "measured-01-fused": true,
+    "measured-01-unfused": true,
+    "measured-02-fused": true,
+    "measured-02-unfused": true,
+    "measured-03-fused": true,
+    "measured-03-unfused": true
+  },
+  "input_categories": {
+    "clean_unique": 25000,
+    "contamination_exact": 500,
+    "contamination_lexical_rewrite": 500,
+    "contamination_semantic_rewrite": 500,
+    "exact_duplicate": 1000,
+    "format_variant_duplicate": 500,
+    "near_duplicate": 1000,
+    "noise_repetition": 500,
+    "noise_short": 500
+  },
+  "measured_runs": 6,
+  "output": {
+    "categories": {
+      "clean_unique": 25000,
+      "contamination_semantic_rewrite": 500
+    },
+    "records": 25500
+  },
+  "output_hashes": [
+    "f8ed9aa47e9411ae23fdcf3316007838fd411c2599d2eba68de133190ea88a03"
+  ],
+  "status": "passed"
+}

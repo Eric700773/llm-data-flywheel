@@ -1,3 +1,17 @@
+<!-- Project modification: prepend the llm-data-flywheel engineering entry point; upstream README below is retained. -->
+# LLM Data Flywheel — Text Governance Engineering Edition
+
+基于 Data-Juicer v1.6.3 的纯 CPU 后训练三态数据治理扩展。
+
+- **使用入口与边界**：[工程说明](custom_pipeline/ENGINEERING_README_ZH.md)
+- **命令**：`python -m custom_pipeline govern --input input.jsonl --schema sft --output-root /path/to/new-output`
+- **测试**：`python -m unittest discover -s custom_pipeline/tests -v`
+- **实现**：上游 PII/MD5/MinHash + SFT/DPO/RLVR 校验，输出清洗、隔离、决策和确定性审计。
+- **实验声明**：L2 跨域本地复核不足，L4 仅为有局限的工程对照，不宣称已证明泛化提升。
+- **合规**：上游 LICENSE 保留；来源和扩展说明见 NOTICE。模型、密钥、大规模样本与缓存不发布。
+
+---
+
 #  Data-Juicer: The Data Operating System for the Foundation Model Era
 <p align="center">
   <a href="https://pypi.org/project/py-data-juicer"><img src="https://img.shields.io/pypi/v/py-data-juicer?logo=pypi&color=026cad" alt="PyPI"></a>
